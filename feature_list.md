@@ -9,5 +9,6 @@
 - Building material duplication with Miles Tickets
 - Flora duplication with bone meal
 - All modpack related texts are located in translation files for easy translation.
+- Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
 # Visual
 - Minecraft villagers look like animal villagers
