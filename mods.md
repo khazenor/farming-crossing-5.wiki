@@ -1,18 +1,33 @@
 # Required, Can't remove from Modpack
-- CraftTweaker
-- Easy NPC
+## Collections
 - Farmers Delight
-- FTB Quests
-- KubeJS
-- Polymorph
+- Aquaculture
+## Decorations:
+- Macaw's Bridges
+- Macaw's Doors
+- Macaw's Fences
+- Macaw's Furniture
+- Macaw's Lights
+- Macaw's Paths
+- Macaw's Roofs
+- Macaw's Trapdoors
+- Macaw's windows
+- Mr Crayfish's Furniture Mod: Refurbished
+## Tweaks
 - Stackable127
 - Villager Names
 - Farming for Blockheads
 - Global Packs
-- Aquaculture
+- EntityJs
+## Visuals
 - Entity Model Features
 - Entity Texture Features
-- EntityJs
+## Modpack Infrastructure
+- CraftTweaker
+- FTB Quests
+- KubeJS
+- Polymorph
+
 # Other Mods
 ## Quality of Life
 - appleskin
@@ -23,10 +38,13 @@
 - JEI
 - MouseTweaks
 - InventoryProfilesNext
+- cycle Paintings
 ## Exploration
 - Artifacts
 ## Server Support
 - Lootr
+## Decorations
+- Macaw's Paintings
 ## Storage
 - Expanded Storage
 ## For Modpack developers
@@ -45,6 +63,9 @@
 - Balm
 - FTB Filter System
 - Gecko Lib
+- Framework
+## Other
+- Easy NPC
 
 # Resource Packs
 - Farming Crossing 4
