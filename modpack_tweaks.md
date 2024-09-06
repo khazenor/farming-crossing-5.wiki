@@ -13,11 +13,5 @@
 - Minecraft villagers and FarmingForBlockheads market villager are retextured to animals by default. (from the Farming Crossing 4 resource pack)
 
 # Crafting Tweaks
-## Furniture Stonecutting
-- You can craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
-## Flora Duplication
-- You can duplicate many flora items from this modpack using bone meal in the crafting table.
-## Building Material Duplication
-- You can duplicate many building materials from this modpack by crafting it with a miles ticket in the crafting table.
 ## Other Crafting Tweaks
 - You can craft a farmingForBlockheads market using miles tickets
