@@ -49,6 +49,7 @@
 - Expanded Storage
 ## For Modpack developers
 - Probjs
+- Default Options
 # Library mods
 - architectoury
 - FTB Library
