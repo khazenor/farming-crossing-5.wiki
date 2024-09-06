@@ -4,8 +4,8 @@
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 ## Earning Tickets
-- Selling meals directly to villagers
-- Selling Fishes for Miles Tickets
+- [Selling meals directly to villagers](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#cooking)
+- [Selling Fishes for Miles Tickets](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#fishing)
 ## Quality of life
 - Building material duplication with Miles Tickets
 - Flora duplication with bone meal
