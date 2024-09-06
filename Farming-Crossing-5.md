@@ -1,16 +1,15 @@
-# Farming Crossing 5
-## Main Features
-### Core mechanics
+# Main Features
+## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
-### Earning Tickets
+## Earning Tickets
 - Selling meals directly to villagers
 - Selling Fishes for Miles Tickets
-### Quality of life
+## Quality of life
 - Building material duplication with Miles Tickets
 - Flora duplication with bone meal
 - All modpack related texts are located in translation files for easy translation.
 - Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
-### Visual
+## Visual
 - Minecraft villagers look like animal villagers
