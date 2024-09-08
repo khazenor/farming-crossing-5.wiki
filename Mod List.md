@@ -2,6 +2,7 @@
 ## Collections
 - Farmers Delight
 - Aquaculture
+- Regions Unexplored
 ## Decorations:
 - Macaw's Bridges
 - Macaw's Doors
@@ -27,6 +28,8 @@
 - FTB Quests
 - KubeJS
 - Polymorph
+## Quality of Life
+- Mob Capturing tool
 
 # Other Mods
 ## Quality of Life
@@ -39,17 +42,27 @@
 - MouseTweaks
 - InventoryProfilesNext
 - cycle Paintings
+- Explorers Compass
+- FTB Essentials
+- Natures Compass
+- Tree Harvester
+- Sophisticated Backpacks
+- Packing Tape
 ## Exploration
 - Artifacts
+- repurposed Structures
+- Towns and Towers
+- Farmers Structures
+- AdoraBuild: Structures
 ## Server Support
 - Lootr
 ## Decorations
 - Macaw's Paintings
 ## Storage
 - Expanded Storage
+- Sophisticated Storage
 ## For Modpack developers
 - Probjs
-- Default Options
 # Library mods
 - architectoury
 - FTB Library
@@ -65,8 +78,19 @@
 - FTB Filter System
 - Gecko Lib
 - Framework
+- Terra Blender
+- Sophisticated Core
+- Caelus
+- Curios
+- Patchouli
+- Cristellib
+- Lithostitched
 ## Other
 - Easy NPC
 
 # Resource Packs
 - Farming Crossing 4
+- AC Digspot Suspicious Sand and Gravel
+
+# Data Packs
+- Unlock All Recipes
