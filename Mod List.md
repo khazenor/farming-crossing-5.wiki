@@ -51,6 +51,13 @@
 - Charm of Undying
 - Rechiseled
 - Chipped
+- Comforts
+- Cosmetic Armor Reworked
+- Crafting on a stick
+- Elytra Slot
+- Extreme Sound Muffler
+- Fish on the line
+- Forgiving Void
 ## Exploration
 - Artifacts
 - repurposed Structures
@@ -66,35 +73,6 @@
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
-## For Modpack developers
-- Probjs
-# Library mods
-- architectoury
-- FTB Library
-- FTB Teams
-- Rhino
-- Searchables
-- collective
-- Kotlin for Forge
-- libIPN
-- Cloth
-- Curios
-- Balm
-- FTB Filter System
-- Gecko Lib
-- Framework
-- Terra Blender
-- Sophisticated Core
-- Caelus
-- Curios
-- Patchouli
-- Cristellib
-- Lithostitched
-- Athena
-- Fusion
-- Resourceful Lib
-- supermartijin642configlib
-- supermartijin642corelib
 ## Other
 - Easy NPC
 
