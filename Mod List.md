@@ -48,6 +48,9 @@
 - Tree Harvester
 - Sophisticated Backpacks
 - Packing Tape
+- Charm of Undying
+- Rechiseled
+- Chipped
 ## Exploration
 - Artifacts
 - repurposed Structures
@@ -58,6 +61,8 @@
 - Lootr
 ## Decorations
 - Macaw's Paintings
+- Chipped
+- Rechiseled
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
@@ -85,6 +90,11 @@
 - Patchouli
 - Cristellib
 - Lithostitched
+- Athena
+- Fusion
+- Resourceful Lib
+- supermartijin642configlib
+- supermartijin642corelib
 ## Other
 - Easy NPC
 
