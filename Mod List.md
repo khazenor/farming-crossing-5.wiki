@@ -3,6 +3,9 @@
 - Farmers Delight
 - Aquaculture
 - Regions Unexplored
+- Dumplings Delight
+- Expanded Delight
+- Fruits Delight
 ## Decorations:
 - Macaw's Bridges
 - Macaw's Doors
