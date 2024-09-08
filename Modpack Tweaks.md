@@ -22,5 +22,15 @@
 - Minecraft villagers and FarmingForBlockheads market villager are retextured to animals by default. (from the Farming Crossing 4 resource pack)
 
 # Crafting Tweaks
-## Other Crafting Tweaks
-- You can craft a farmingForBlockheads market using miles tickets
+- farmingForBlockheads market from miles tickets
+- Campfire using only logs and sticks
+- Campfire using charcoal
+- Melon from melon slices
+- Clay blocks from clay ball 
+- Feather from eggs
+- Concrete from concrete powder
+- Nether wart from nether wart block
+- Cobblestone from cobbled deepslate
+- Chest from logs
+- Sticks from logs
+- Bells are craftable
