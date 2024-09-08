@@ -14,6 +14,7 @@
 - Macaw's Trapdoors
 - Macaw's windows
 - Mr Crayfish's Furniture Mod: Refurbished
+- Handcrafted
 ## Tweaks
 - Stackable127
 - Villager Names
@@ -58,6 +59,8 @@
 - Extreme Sound Muffler
 - Fish on the line
 - Forgiving Void
+- Gravestone
+- Hand over your items
 ## Exploration
 - Artifacts
 - repurposed Structures
@@ -70,6 +73,7 @@
 - Macaw's Paintings
 - Chipped
 - Rechiseled
+- Framed Blocks
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
