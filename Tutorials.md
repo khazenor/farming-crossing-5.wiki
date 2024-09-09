@@ -34,3 +34,10 @@
 3) Right click the toaster with the ingredient to put it in the toaster
 4) Right click the toaster again to start the toasting process
 5) The product would be automatically dispence after it's done toasting
+
+## Making Jello Using the Cauldron
+1) Place the campfire and the cauldron on top of the campfire
+2) Right click the cauldron with a lemon slice
+3) Right click the cauldron 6 times with the desired fruit
+4) Right click the cauldron with a sugar
+5) Right click the cauldron with a slime ball
