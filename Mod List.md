@@ -64,6 +64,9 @@
 - Forgiving Void
 - Gravestone
 - Hand over your items
+- Better Recipe Books
+- Open Blocks Elevator
+- MES - Moog's End Structures
 ## Exploration
 - Artifacts
 - repurposed Structures
@@ -72,11 +75,13 @@
 - AdoraBuild: Structures
 ## Server Support
 - Lootr
+- Open Parties and Claims
 ## Decorations
 - Macaw's Paintings
 - Chipped
 - Rechiseled
 - Framed Blocks
+- Additional Lights
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
