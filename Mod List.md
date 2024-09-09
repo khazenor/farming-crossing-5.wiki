@@ -76,6 +76,7 @@
 - Xaeros World Map
 - Xaeros Mini Map
 - Xaero Plus
+- Camera Mod
 ## Exploration
 - Artifacts
 - repurposed Structures
