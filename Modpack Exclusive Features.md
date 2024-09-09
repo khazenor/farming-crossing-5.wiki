@@ -2,6 +2,7 @@
 # Fish Selling
 # Furniture Stonecutting
 - You can craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
+- Modded logs and planks can be stonecutted to furniture with similar vanilla woods
 # Flora Duplication
 - You can duplicate many flora items from this modpack using bone meal in the crafting table.
 # Building Material Duplication
