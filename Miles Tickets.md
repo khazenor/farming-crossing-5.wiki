@@ -61,5 +61,10 @@
 - You can purchase all kinds of items through the FarmingForBlockheads market.
 - If you type in "market" in the JEI search bar you can see all the items that are for sale
 ## Notable items groups on sale:
+- Cushions and seats to customize the look of handcrafted furniture
+- Animal meats
+- Dyes
+- Hostile mob drops
 - Enchanting books for all enchantments
+- Spawn eggs
 - Items required for collection quests (at a marked up price of 64 tixs to encourage you to still do the collection quests)
