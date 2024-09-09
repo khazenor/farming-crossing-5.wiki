@@ -77,6 +77,7 @@
 - Xaeros Mini Map
 - Xaero Plus
 - Camera Mod
+- Amendments
 ## Exploration
 - Artifacts
 - repurposed Structures
@@ -95,6 +96,7 @@
 - Framed Blocks
 - Additional Lights
 - Snow Under Trees
+- Iris
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
