@@ -67,24 +67,30 @@
 - Better Recipe Books
 - Open Blocks Elevator
 - MES - Moog's End Structures
+- Simple Magnets
 ## Exploration
 - Artifacts
 - repurposed Structures
 - Towns and Towers
 - Farmers Structures
 - AdoraBuild: Structures
+- Structory
+- Structory: Towers
 ## Server Support
 - Lootr
 - Open Parties and Claims
-## Decorations
+## Decorations/Aesthetics
 - Macaw's Paintings
 - Chipped
 - Rechiseled
 - Framed Blocks
 - Additional Lights
+- Snow Under Trees
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
+- Storage Drawers
+- Tom's Storage Mod
 ## Other
 - Easy NPC
 
