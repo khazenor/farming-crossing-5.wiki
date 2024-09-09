@@ -73,6 +73,9 @@
 - Trade Cycling
 - Trading Post
 - Trash Cans
+- Xaeros World Map
+- Xaeros Mini Map
+- Xaero Plus
 ## Exploration
 - Artifacts
 - repurposed Structures
