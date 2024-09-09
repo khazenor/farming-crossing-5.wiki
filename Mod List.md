@@ -34,6 +34,7 @@
 - Polymorph
 ## Quality of Life
 - Mob Capturing tool
+- Waystones
 
 # Other Mods
 ## Quality of Life
@@ -68,6 +69,10 @@
 - Open Blocks Elevator
 - MES - Moog's End Structures
 - Simple Magnets
+- Tool Belt
+- Trade Cycling
+- Trading Post
+- Trash Cans
 ## Exploration
 - Artifacts
 - repurposed Structures
