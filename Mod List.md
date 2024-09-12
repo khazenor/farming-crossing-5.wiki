@@ -87,6 +87,8 @@
 - AdoraBuild: Structures
 - Structory
 - Structory: Towers
+- Relics
+- Ralics: Artifact Compat
 ## Server Support
 - Lootr
 - Open Parties and Claims
