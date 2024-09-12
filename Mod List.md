@@ -78,6 +78,7 @@
 - Xaero Plus
 - Camera Mod
 - Amendments
+- Spice of Life Onion
 ## Exploration
 - Artifacts
 - repurposed Structures
