@@ -50,7 +50,6 @@
 - Explorers Compass
 - FTB Essentials
 - Natures Compass
-- Tree Harvester
 - Sophisticated Backpacks
 - Packing Tape
 - Charm of Undying
@@ -79,6 +78,9 @@
 - Camera Mod
 - Amendments
 - Spice of Life Onion
+- Panda's Falling Trees
+- Right Click Harvest
+- Building Gadgets
 ## Exploration
 - Artifacts
 - repurposed Structures
