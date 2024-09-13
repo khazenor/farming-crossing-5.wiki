@@ -81,6 +81,7 @@
 - Panda's Falling Trees
 - Right Click Harvest
 - Building Gadgets
+- Midnight Controls
 ## Exploration
 - Artifacts
 - repurposed Structures
