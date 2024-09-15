@@ -2,4 +2,4 @@
 ## Quest localization files
 - config\ftbquests\quests\lang\en_us.snbt
 ## Modpack feature localization files
-- kubejs\assets\kubejs\lang\en_us.json
+- global_packs\fc_packs\modpack_translations\assets\farming_crossing\lang\en_us.json
