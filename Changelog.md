@@ -1,5 +1,8 @@
 # 0.0.2 (in progress)
 - Fix translation texts not displaying correctly on servers
+- customer order are now displayed using the minecraft chest gui instead of the written book
+  - it's now displayed by right clicking a new item
+- Added tooltips and quest descriptions to tell people to avoid using the stove recipe book for now due to the crash
 # 0.0.1
 - Added the barrel cactus and cactus flower to collection quests
 - Fix market not working on servers
