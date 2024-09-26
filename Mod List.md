@@ -103,11 +103,14 @@
 - Additional Lights
 - Snow Under Trees
 - Iris
+- Domum Ornamentum
+- Multipiston
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
 - Storage Drawers
 - Tom's Storage Mod
+- Storage Racks
 ## Other
 - Easy NPC
 
