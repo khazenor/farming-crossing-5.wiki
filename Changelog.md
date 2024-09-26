@@ -1,4 +1,4 @@
-# 0.0.2 (in progress)
+# 0.0.2
 - Fix translation texts not displaying correctly on servers
 - Customer order are now displayed using the minecraft chest gui instead of the written book
   - it's now displayed by right clicking a new item
