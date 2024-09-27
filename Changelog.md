@@ -1,3 +1,29 @@
+# 0.0.3 (in progress)
+## Mods Updated
+- CTOV
+- Adorabuild structures
+- Aquaculture
+- betterchunkloading
+- betterfpsdist
+- cloth-config
+- comforts
+- connectivity
+- CraftTweaker
+- curios
+- entity_model_features_neoforge
+- entity_texture_features_neoforge
+- jei
+- lithostitched
+- lootr
+- moonlight
+- PuzzlesLib
+- rarcompat
+- recipeessentials
+- relics
+- sophisticatedbackpacks
+- sophisticatedcore
+- sophisticatedstorage
+- Storage Drawers-neoforge
 # 0.0.2
 - Fix translation texts not displaying correctly on servers
 - Customer order are now displayed using the minecraft chest gui instead of the written book
