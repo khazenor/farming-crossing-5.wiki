@@ -1,4 +1,4 @@
-# 0.0.3 (in progress)
+# 0.0.3
 - FC4 Diet mechanic is now added!
 ## Food Selling Mechanic
 - Clicking on the merchant from farmingForBlockheads for the first time to sell will no longer display the "you already have an order from ..." error message
