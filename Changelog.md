@@ -1,4 +1,37 @@
 # 0.0.3 (in progress)
+- FC4 Diet mechanic is now added!
+## Food Selling Mechanic
+- Clicking on the merchant from farmingForBlockheads for the first time to sell will no longer display the "you already have an order from ..." error message
+- Submitting a meal to a customer no longer causes the order item to flash in your inventory
+## Market
+- Default trades from FarmingForBlockheads should no longer be available by searching
+### Now purchaseable
+- Saddles
+- Beehive
+### Now Cheaper
+- crops
+- bee spawn egg
+## Config
+- Right click harvest no longer requires a hoe
+- Hostile mob is not disabled via the In control mod instead of KubeJS
+- Disable zombie from spawning in zombie sieges
+- Added more items for sell by Jess
+## Quests
+- Corrected fruit jello tutorial
+- players now get an architect table as a quest reward to help build Jess's Office
+- remove waypoints from quest rewards and add it to Jess's shop
+- Cooking up to 10 unique dishes will allow the player to get some crops of their choosing
+## Mods Removed
+- buildinggadgets2
+- Extra Delight
+- Expanded Delight
+- Spice of Life Onion
+## Mods Added
+- badhorsefix
+- horseinboat
+- horsescanswim
+- SkinnedCarts
+- In control
 ## Mods Updated
 - CTOV
 - Adorabuild structures

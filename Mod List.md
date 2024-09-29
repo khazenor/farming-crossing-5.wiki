@@ -4,7 +4,6 @@
 - Aquaculture
 - Regions Unexplored
 - Dumplings Delight
-- Expanded Delight
 - Fruits Delight
 ## Decorations:
 - Macaw's Bridges
@@ -18,6 +17,7 @@
 - Macaw's windows
 - Mr Crayfish's Furniture Mod: Refurbished
 - Handcrafted
+- Domum Ornamentum
 ## Tweaks
 - Stackable127
 - Villager Names
@@ -77,11 +77,13 @@
 - Xaero Plus
 - Camera Mod
 - Amendments
-- Spice of Life Onion
 - Panda's Falling Trees
 - Right Click Harvest
 - Building Gadgets
 - Midnight Controls
+- badhorsefix
+- horseinboat
+- horsescanswim
 ## Exploration
 - Artifacts
 - repurposed Structures
@@ -103,8 +105,8 @@
 - Additional Lights
 - Snow Under Trees
 - Iris
-- Domum Ornamentum
 - Multipiston
+- SkinnedCarts
 ## Storage
 - Expanded Storage
 - Sophisticated Storage
@@ -120,3 +122,4 @@
 
 # Data Packs
 - Unlock All Recipes
+- Crafting Tweaks from Vanilla Tweaks
