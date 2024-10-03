@@ -1,5 +1,5 @@
 support translation for diet mechanic
-# 0.0.4 (in progress)
+# 0.0.4
 ## Tuna processing
 - You can now process tuna into different cuts of tuna and make nigiri out of them!
 - You can sell nigiri plates by right clicking a villager, fc5 npc, or market merchant with the nigiri plate in your hand
