@@ -1,4 +1,7 @@
 support translation for diet mechanic
+# (in progress)
+# 0.0.5
+- fix startup script crash because of a loading error
 # 0.0.4
 ## Tuna processing
 - You can now process tuna into different cuts of tuna and make nigiri out of them!
