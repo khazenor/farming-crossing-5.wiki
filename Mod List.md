@@ -79,11 +79,12 @@
 - Amendments
 - Panda's Falling Trees
 - Right Click Harvest
-- Building Gadgets
 - Midnight Controls
 - badhorsefix
 - horseinboat
 - horsescanswim
+- Dynamic Lights
+- Constant Music
 ## Exploration
 - Artifacts
 - repurposed Structures

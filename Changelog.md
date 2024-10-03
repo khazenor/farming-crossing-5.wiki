@@ -1,3 +1,17 @@
+support translation for diet mechanic
+# 0.0.4 (in progress)
+## Tuna processing
+- You can now process tuna into different cuts of tuna and make nigiri out of them!
+- You can sell nigiri plates by right clicking a villager, fc5 npc, or market merchant with the nigiri plate in your hand
+## Other Changes
+- Fix Diet mechanic tooltips
+- Cooked Rice is no longer classified as savory
+- Fixed collection notification message translation display
+- storage quest now reward a crafting terminal instead of a storage terminal
+- Check food cravings item now available to purchase in the market
+## Mod Added:
+- Dynamic Lights
+- Constant Music
 # 0.0.3
 - FC4 Diet mechanic is now added!
 ## Food Selling Mechanic
@@ -13,7 +27,7 @@
 - bee spawn egg
 ## Config
 - Right click harvest no longer requires a hoe
-- Hostile mob is not disabled via the In control mod instead of KubeJS
+- Hostile mob is now disabled via the In control mod instead of KubeJS
 - Disable zombie from spawning in zombie sieges
 - Added more items for sell by Jess
 ## Quests
