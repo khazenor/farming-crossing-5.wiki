@@ -33,7 +33,7 @@
 2) Right click the generator then the toaster using the wrench
 3) Right click the toaster with the ingredient to put it in the toaster
 4) Right click the toaster again to start the toasting process
-5) The product would be automatically dispence after it's done toasting
+5) The product would be automatically dispense after it's done toasting
 
 ## Making Jello Using the Cauldron
 1) Place the campfire and the cauldron on top of the campfire

@@ -1,5 +1,23 @@
 support translation for diet mechanic
-# (in progress)
+# 0.1.0
+## Note
+- strongly suggests restarting the world for this update.
+## Quests
+- Pamela is now ready to visit! Cooking quests are now restructured to be Pamela related!
+- Sam is also ready to visit!
+- Change the block color pallet for jess move in
+- Added a quest and item to check collection quests.  The item is also for sale in the market
+### restructured many quests in the main quest line
+- cooking quest are now gated until after Jess moves in
+- Jess now move in earlier
+## Other changes
+- remove selling of tuna (you can how sell tuna nigiri plates instead)
+- Building material duplication with tickets how makes 50 instead of 32
+- enable warden spawning
+## Technical changes
+- support translations for FC5 related custom items
+- add load priorities to all script files that are read by other files
+
 # 0.0.5
 - fix startup script crash because of a loading error
 # 0.0.4

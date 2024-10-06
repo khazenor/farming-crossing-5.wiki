@@ -1,6 +1,11 @@
 - As you go through the quests, you will have opportunities to move in villagers.
 - After you have completed enough quests to move in the villager, you will find two repeatable quests in the "Inviting Villagers" quest chapter.  One to spawn the villager and another to help you locate the villager
+- The first villager you would move in is Jess.  After that you would be able to move in Pamela and Sam.
 
-# villagers available for move in:
-## Jess
-- To unlock: Follow the quest "Building an Office"
+# Villagers available to move in
+## Jess:
+- Jess the Beaver is the entrepreneurial beaver who sold you the Adventurer's Settlement package and invited you to this new land. She’s offering to sell you a wide range of furniture, hats, and decorations if you can find a place for her to set up shop.
+## Pamela:
+- Pamela the Rabbit is a hobbyist gardener and head chef of the Carrot Place, an award winning restaurant. She’s excited to help you cook the finest dishes for your fellow villagers.
+## Sam:
+- Sam the Osprey is an elite sushi chef and obsessive fisherman. He will buy fish from you and sell expertly prepared sushi
