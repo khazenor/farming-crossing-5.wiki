@@ -1,6 +1,9 @@
 # Farming Crossing 5 Main Features
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
+- Building prompts with given block palettes
+- Interact and help move in NPCs from completing quests
+- Gather progressively larger amount of tickets to unlock larger and larger area of creative flight!
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 ## Earning Tickets

@@ -7,7 +7,12 @@
 # Quest Chapter Breakdown
 ## Farming Crossing!
 - This is the main quest line of the pack.  Make sure to complete all available quests in this chapter to make sure all other chapters are properly unlocked.
-- This chapter also contains guidance on how the modpack works.
+- This chapter also contains guidance on how the modpack works and some core mechanics of the pack.
+### Core mechanics:
+- Helping out NPCs and help them move in:
+  - You would be getting "phone calls" (aka quest descriptions) about helping out villagers. As you progress in the quests you will have access to a test in the "Inviting Villagers" quest chapter to invite them.
+- Building Support:
+  - You can submit progressively more and more tickets in quests to obtain more beacons that grant you creatively flight over a limited area.
 ### Topics Covered
 - How collection quest works for this modpack
 - How to use all cooking utensils in this modpack

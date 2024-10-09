@@ -1,4 +1,53 @@
-support translation for diet mechanic
+# v0.1.1
+## New Content
+- new line of quest with progressively larger ticket requirements to unlock progressively larger areas for creative flight.
+## tweaks
+- enable pillagers to spawn in pillager outposts
+- calamari now purchaseable in the market
+## Quests
+- meadow sage added to flora collection
+- remove starshell turtle from fishing quests
+## Diet
+- fix sometimes the player doesn't get notified of their cravings on time.
+- classify hamimelon_juice as wet
+### no longer savory
+- chinese cabbage and leaf
+- raw porkchop
+## Technical changes
+- change from fc datapacks to zips instead of folders to avoid filename too long errors on windows
+## Mods removed
+- better recipe books
+## Mods Added
+- progressive flight
+- everything copper
+- double doors
+## Mods Updated
+- ctov
+- domum ornamentum
+- gravestone
+- sophisticated backpacks
+- sophisticated core
+- sophisticated storage
+- storage drawers
+- storage racks
+- structurize
+- trashcans
+- amendments
+- architectury
+- blockui
+- camera
+- dumplings delight rewrapped
+- elytraslot
+- moonlight
+- balm
+- jei
+- multipiston
+- rarcompat
+- resourcefullib
+- toms storage
+- trade cycling
+- xaero plus
+- xaeros minimap
 # 0.1.0
 ## Note
 - strongly suggests restarting the world for this update.
@@ -30,6 +79,7 @@ support translation for diet mechanic
 - Fixed collection notification message translation display
 - storage quest now reward a crafting terminal instead of a storage terminal
 - Check food cravings item now available to purchase in the market
+- support translation for diet mechanic
 ## Mod Added:
 - Dynamic Lights
 - Constant Music
