@@ -1,3 +1,15 @@
+# v0.1.3 (in progress)
+## mods added
+- addtional lanterns
+- je archaeology
+- measurements
+- moog's nether structures
+- moog's soaring structures
+- Moog's Voyager Structures
+- bridging mod
+- dismount entity
+- spyglass improvements
+- uppers
 # v0.1.2
 ## New Content
 - You can now cook and sell catfish and cheesy grits! (similar to how you sell nigiri plates)
