@@ -1,3 +1,41 @@
+# v0.1.2
+## New Content
+- You can now cook and sell catfish and cheesy grits! (similar to how you sell nigiri plates)
+## FC feature configs
+- Added region explored tree logs for block duplication
+- enchanted books available in the market again
+- nigiri plate now sells for 16 tix each
+## Quests
+- Spelling changes in quest descriptions
+- Sam and Pamela summoning and highlighting quests are now repeatable
+## Mod/game config
+- Added opening panorama, title, and splashes
+- Oneul's music added for biome music, thanks Az!
+- Update many mods
+## Diet
+- baked potato is now heavy
+- nigiri items now classified as savory and nigiri platter is now heavy and savory
+## Mods Added:
+- connected glass
+- biome music
+- Travelers Titles
+- Yungs Api
+- loot integrations
+- YungsBetterDesertTemples
+- YungsBetterDungeons
+- YungsBetterEndIsland
+- YungsBetterJungleTemples
+- YungsBetterMineshafts
+- YungsBetterNetherFortresses
+- YungsBetterOceanMonuments
+- YungsBetterStrongholds
+- YungsBetterWitchHuts
+- YungsBridges
+- YungsExtras
+## Mods Removed:
+- constant music
+- storage racks
+- structurize
 # v0.1.1
 ## New Content
 - new line of quest with progressively larger ticket requirements to unlock progressively larger areas for creative flight.

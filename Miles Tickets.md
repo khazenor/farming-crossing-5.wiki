@@ -8,6 +8,7 @@
 ## Fishing
 - You can put two of most fishes in a crafting table and get tickets! The amount of tickets they go for depends on how rare the fishes is to catch!
 - If you catch a tuna, you can craft a nigiri plate with it and sell it directly to customers (villager, fc5 npc, or market merchant) by right clicking them with the nigiri plate in your hand
+- Similarly, if you catch a catfish, you can cook it to a fried catfish and cheesy grits and sell it directly to customers
 
 ## Cooking
 - You can earn tickets by cooking dishes for the villagers!

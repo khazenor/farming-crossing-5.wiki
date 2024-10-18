@@ -2,6 +2,7 @@
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
+- Complete quests to invite 3 modpack specific npc's to your world
 - Interact and help move in NPCs from completing quests
 - Gather progressively larger amount of tickets to unlock larger and larger area of creative flight!
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
@@ -16,3 +17,7 @@
 - Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
 ## Visual
 - Minecraft villagers look like animal villagers
+
+## Credits
+- Opening panorama and music customization credits to Az
+- Animal Villagers textures adopted from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
