@@ -1,4 +1,8 @@
-# v0.1.3 (in progress)
+# v0.1.4
+- updated animal villagers texture pack
+- Jess now sells mob capturing tools
+- leads now available to purchase in the market
+# v0.1.3
 ## mods added
 - addtional lanterns
 - je archaeology
