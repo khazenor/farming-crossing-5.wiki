@@ -4,8 +4,8 @@
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
 - Complete quests to invite 3 modpack specific npc's to your world
-- Interact and help move in NPCs from completing quests
 - Gather progressively larger amount of tickets to unlock larger and larger area of creative flight!
+- Eat food that satisfy for cravings to get random potion buffs
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 ## Earning Tickets

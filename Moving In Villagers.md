@@ -8,4 +8,4 @@
 ## Pamela:
 - Pamela the Rabbit is a hobbyist gardener and head chef of the Carrot Place, an award winning restaurant. She’s excited to help you cook the finest dishes for your fellow villagers.
 ## Sam:
-- Sam the Osprey is an elite sushi chef and obsessive fisherman. He will buy fish from you and sell expertly prepared sushi
+- Sam the Osprey is an elite sushi chef and obsessive fisherman. He will guide you though making nigiris and sell you fishing related goods.

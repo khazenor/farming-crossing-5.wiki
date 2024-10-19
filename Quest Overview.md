@@ -1,5 +1,5 @@
 # Quest Navigation
-- To access quests, press the `~` key or click on the book icon at the top left corner of your inventory screen
+- Click on the book icon at the top left corner of your inventory screen. (You can also config the key bind for opening quests in the key binds menu)
 - After the quest book is open, mouse over the tab at the left hand side of the screen to reveal the quest chapters
   - You can press the pin button on the top right corner of this tab to keep the quest tab open.
 - When you have completed multiple quests and want to claim all quest rewards at the same time, press the bag and arrow icon on the top right hand corner to claim all rewards.

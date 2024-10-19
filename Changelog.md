@@ -1,3 +1,5 @@
+# Farming Crossing 5 v(in progress)
+- removed "Beta" from the modpack title in title screen
 # Farming Crossing 5: Made to Order! v1.0.0
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
