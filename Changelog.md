@@ -3,6 +3,7 @@
 - melon slices are now classified as wet foods
 - Added chisel to Jess building package
 - Added more items to Jess's shop and made powered rails cheaper
+- Removed pork_celery_boiled_dumpling from customer orders
 ## Mods Removed:
 - Moog's Voyager Structures
 - Moog's End Structures
