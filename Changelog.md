@@ -1,5 +1,13 @@
-# Farming Crossing 5 v(in progress)
+# Farming Crossing 5 v1.0.1
 - removed "Beta" from the modpack title in title screen
+- melon slices are now classified as wet foods
+- Added chisel to Jess building package
+- Added more items to Jess's shop and made powered rails cheaper
+## Mods Removed:
+- Moog's Voyager Structures
+- Moog's End Structures
+- Moog's Nether Structures
+- Moog's Soaring Structures
 # Farming Crossing 5: Made to Order! v1.0.0
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
