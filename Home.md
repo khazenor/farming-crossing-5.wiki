@@ -21,6 +21,7 @@
 ## Credits
 - Opening panorama and music customization credits to Az
 - Animal Villagers textures adopted from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
+- Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
 ## Links
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
@@ -143,17 +144,13 @@
 - [Macaw's Trapdoors (by sketch_macaw)](https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors)
 - [Macaw's Windows (by sketch_macaw)](https://www.curseforge.com/minecraft/mc-mods/macaws-windows)
 - [Measurements (by Mrbysco)](https://www.curseforge.com/minecraft/mc-mods/measurements)
-- [MES - Moog's End Structures (by finndog_123)](https://www.curseforge.com/minecraft/mc-mods/moogs-end-structures)
 - [MidnightControls (by Motschen)](https://www.curseforge.com/minecraft/mc-mods/midnightcontrols)
-- [MNS - Moog's Nether Structures (by finndog_123)](https://www.curseforge.com/minecraft/mc-mods/mns-moogs-nether-structures)
 - [Mob Capturing Tool (by matyrobbrt)](https://www.curseforge.com/minecraft/mc-mods/mob-capturing-tool)
 - [ModernFix (by embeddedt)](https://www.curseforge.com/minecraft/mc-mods/modernfix)
 - [Moonlight Lib (by MehVahdJukaar)](https://www.curseforge.com/minecraft/mc-mods/selene)
 - [Mouse Tweaks (by YaLTeR)](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks)
 - [MrCrayfish's Furniture Mod: Refurbished (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture)
-- [MSS - Moog's Soaring Structures (by finndog_123)](https://www.curseforge.com/minecraft/mc-mods/mss-moogs-soaring-structures)
 - [Multi-Piston (by Raycoms)](https://www.curseforge.com/minecraft/mc-mods/multi-piston)
-- [MVS - Moog's Voyager Structures (by finndog_123)](https://www.curseforge.com/minecraft/mc-mods/moogs-voyager-structures)
 - [Nature's Compass (by Chaosyr)](https://www.curseforge.com/minecraft/mc-mods/natures-compass)
 - [OctoLib (by SSKirillSS)](https://www.curseforge.com/minecraft/mc-mods/octo-lib)
 - [Open Parties and Claims (by xaero96)](https://www.curseforge.com/minecraft/mc-mods/open-parties-and-claims)
