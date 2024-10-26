@@ -1,7 +1,7 @@
 - As you go through the quests, you will have opportunities to move in villagers.
 - After you have completed enough quests to move in the villager, you will find two repeatable quests in the "Inviting Villagers" quest chapter.  One to spawn the villager and another to help you locate the villager
 - The first villager you would move in is Jess.  After that you would be able to move in Pamela and Sam.
-- Ren and Bernina requires a Village Capacity Permit to be obtained before you can move them in
+- Ren and Bernina requires a Village Capacity Permit to be obtained before you can move them in (available only after you have moved in Jess, Sam, and Pamela)
 
 # Villagers available to move in
 ## Jess:
