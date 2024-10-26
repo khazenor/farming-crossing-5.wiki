@@ -3,7 +3,7 @@
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
-- Complete quests to invite 3 modpack specific npc's to your world
+- Complete quests to invite 5 modpack specific npc's to your world
 - Gather progressively larger amount of tickets to unlock larger and larger area of creative flight!
 - Eat food that satisfy for cravings to get random potion buffs
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
@@ -16,6 +16,7 @@
 - Flora duplication with bone meal
 - All modpack related texts are located in translation files for easy translation.
 - Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
+- Ability to smith non-diamond tools and armors to diamond tier
 ## Visual
 - Minecraft villagers look like animal villagers
 ## Credits
@@ -32,6 +33,7 @@
 - [Additional Lanterns (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/additional-lanterns)
 - [Additional Lights (by mgen256)](https://www.curseforge.com/minecraft/mc-mods/additional-lights)
 - [AdoraBuild: Structures (by AdoraBuild)](https://www.curseforge.com/minecraft/mc-mods/adorabuild-structures)
+- [Advanced Netherite (Forge / NeoForge) (by AutovwDev)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
 - [AI Improvements (by QueenOfMissiles)](https://www.curseforge.com/minecraft/mc-mods/ai-improvements)
 - [Almanac Lib (by frikinjay)](https://www.curseforge.com/minecraft/mc-mods/almanac-lib)
 - [Alternate Current (by SpaceWalkerRS)](https://www.curseforge.com/minecraft/mc-mods/alternate-current)
@@ -46,6 +48,7 @@
 - [Better chunk loading[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/better-chunk-loading-forge-fabric)
 - [Better Fps - Render Distance[Forge] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance)
 - [Better Title Screen (by Girafi)](https://www.curseforge.com/minecraft/mc-mods/better-title-screen)
+- [Better Tridents [Forge & Fabric] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/better-tridents)
 - [Biome Music[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/biome-music)
 - [BlockUI (by Raycoms)](https://www.curseforge.com/minecraft/mc-mods/blockui)
 - [Bridging Mod (by CG360)](https://www.curseforge.com/minecraft/mc-mods/bridging-mod)
@@ -62,9 +65,12 @@
 - [Collective (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/collective)
 - [Comforts (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/comforts)
 - [Complementary Shaders - Reimagined (by EminGT)](https://www.curseforge.com/minecraft/shaders/complementary-reimagined)
+- [Compost Bag (by Dhyces)](https://www.curseforge.com/minecraft/mc-mods/compost-bag)
 - [Connected Glass (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/connected-glass)
 - [Connectivity[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/connectivity)
 - [Controlling (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/controlling)
+- [Convenient Curios Container (by LeoBeliik)](https://www.curseforge.com/minecraft/mc-mods/convenient-curios-container)
+- [Corail Woodcutter (by Corail_31)](https://www.curseforge.com/minecraft/mc-mods/corail-woodcutter)
 - [Cosmetic Armor Reworked (by LainMI)](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked)
 - [Crafting on a stick (by OfekN_)](https://www.curseforge.com/minecraft/mc-mods/crafting-on-a-stick)
 - [CraftTweaker (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
@@ -74,6 +80,7 @@
 - [Cupboard (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/cupboard)
 - [Curios API Continuation (by SSKirillSS)](https://www.curseforge.com/minecraft/mc-mods/curios-continuation)
 - [Cycle Paintings (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/cycle-paintings)
+- [Dis-Enchanting Table (by Lupin)](https://www.curseforge.com/minecraft/mc-mods/dis-enchanting-table)
 - [Dismount Entity (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/dismount-entity)
 - [Domum Ornamentum (by OrionOnline)](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum)
 - [Double Doors (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/double-doors)
@@ -110,13 +117,17 @@
 - [GeckoLib (by Gecko)](https://www.curseforge.com/minecraft/mc-mods/geckolib)
 - [Get It Together, Drops! (by bl4ckscor3)](https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops)
 - [Global Packs (by JTK222)](https://www.curseforge.com/minecraft/mc-mods/drp-global-datapack)
+- [Golden Hopper (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/golden-hopper)
 - [GraveStone Mod (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod)
 - [Hand Over Your Items (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/hand-over-your-items)
 - [Handcrafted (by terrariumearth)](https://www.curseforge.com/minecraft/mc-mods/handcrafted)
+- [Hang Glider [Forge & Fabric] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/hang-glider)
+- [Horse Expert (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/horse-expert)
 - [HorseInBoat (by legosteenjaap)](https://www.curseforge.com/minecraft/mc-mods/horseinboat)
 - [Horses can Swim (by gohkenytp)](https://www.curseforge.com/minecraft/mc-mods/horses-can-swim)
 - [In Control! (by McJty)](https://www.curseforge.com/minecraft/mc-mods/in-control)
 - [Inventory Profiles Next (by mirinimi)](https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next)
+- [Inventory Totem (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/inventory-totem)
 - [Iris Shaders (by coderbot)](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
 - [Jade 🔍 (by Snownee)](https://www.curseforge.com/minecraft/mc-mods/jade)
 - [JamLib (by jamalam360)](https://www.curseforge.com/minecraft/mc-mods/jamlib)
@@ -147,6 +158,7 @@
 - [MidnightControls (by Motschen)](https://www.curseforge.com/minecraft/mc-mods/midnightcontrols)
 - [Mob Capturing Tool (by matyrobbrt)](https://www.curseforge.com/minecraft/mc-mods/mob-capturing-tool)
 - [ModernFix (by embeddedt)](https://www.curseforge.com/minecraft/mc-mods/modernfix)
+- [MonoLib (by jason13official)](https://www.curseforge.com/minecraft/mc-mods/monolib)
 - [Moonlight Lib (by MehVahdJukaar)](https://www.curseforge.com/minecraft/mc-mods/selene)
 - [Mouse Tweaks (by YaLTeR)](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks)
 - [MrCrayfish's Furniture Mod: Refurbished (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture)
@@ -182,6 +194,7 @@
 - [Sophisticated Storage (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - [Spyglass Improvements: Zoom, Quick Access... [Fabric/Forge] (by Im_JC52)](https://www.curseforge.com/minecraft/mc-mods/spyglass-improvements)
 - [Stackable127 (by linkachugaming0)](https://www.curseforge.com/minecraft/mc-mods/stackable127)
+- [Storage Delight (Forge & Neoforge) (by axperty)](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge)
 - [Storage Drawers (by Texelsaur)](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)
 - [Structory (by botanydev)](https://www.curseforge.com/minecraft/mc-mods/structory)
 - [Structory: Towers (by botanydev)](https://www.curseforge.com/minecraft/mc-mods/structory-towers)
@@ -190,6 +203,7 @@
 - [SuperMartijn642's Config Lib (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib)
 - [SuperMartijn642's Core Lib (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib)
 - [TerraBlender (NeoForge) (by TheAdubbz)](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge)
+- [Tiny Coal (by AzureDoomC)](https://www.curseforge.com/minecraft/mc-mods/tiny-coal)
 - [Tom's Simple Storage Mod (by tom54541)](https://www.curseforge.com/minecraft/mc-mods/toms-storage)
 - [Tool Belt (by gigaherz)](https://www.curseforge.com/minecraft/mc-mods/tool-belt)
 - [Towns and Towers (by Biban_Auriu)](https://www.curseforge.com/minecraft/mc-mods/towns-and-towers)
@@ -198,6 +212,7 @@
 - [Trash Cans (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/trash-cans)
 - [Traveler's Titles (NeoForge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/travelers-titles-neoforge)
 - [Uppers (by vadis365)](https://www.curseforge.com/minecraft/mc-mods/uppers)
+- [Useful Hats (by thecech12)](https://www.curseforge.com/minecraft/mc-mods/useful-hats)
 - [Villager Names (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/villager-names)
 - [Waystones (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/waystones)
 - [Xaero's Minimap (by xaero96)](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)

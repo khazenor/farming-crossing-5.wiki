@@ -1,3 +1,32 @@
+# Farming Crossing 5 v1.1.0
+## 2 New NPC's are Moving In!
+- Check out the "Inviting More Villagers" quest in the "Farming Crossing!" chapter to find out more!
+## Tweaks
+- Region explored saplings are now compostable
+- Corail sawmills can be used to make wooden furniture
+## Quests
+- Remove progressive flight beacon quests since they are causing server crashes when players bump one another outside of the beacon range
+- Added tall hyacinth tall and hyacinth bloom to flora collection
+## Market and Npc Shops
+- Pamela now also sells honey bottles
+- Blueberries and phantom membrane are now available in the market
+## Mods Added
+- advanced netherite
+- Better Tridents
+- compost bag
+- convenient curios container
+- corail woodcutter
+- disenchanting table
+- golden hopper
+- hang glider
+- horse expert
+- inventory totem
+- monolib
+- storage delight
+- tiny coal
+- untitled duck mod
+- useful hats
+## Updated many mods
 # Farming Crossing 5 v1.0.1
 - removed "Beta" from the modpack title in title screen
 - melon slices are now classified as wet foods
