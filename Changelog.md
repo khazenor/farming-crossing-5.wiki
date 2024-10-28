@@ -1,11 +1,10 @@
 # Farming Crossing 5 v1.1.1
 ## FC mechanics
 - torches can now be cut to different lighting blocks with the sawmill or stonecutter
-### Jess's Shop
-#### Now for sell
+### Jess's Shop: Now for sell
 - warp plates
 - compost bags
-#### No longer for sell
+### Jess's Shop: No longer for sell
 - warp stones
 ## Configs
 - Fruits Delight tree fruit will now stay on the tree instead of dropping
