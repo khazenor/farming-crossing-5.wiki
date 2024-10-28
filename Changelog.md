@@ -1,3 +1,22 @@
+# Farming Crossing 5 v1.1.1
+## FC mechanics
+- torches can now be cut to different lighting blocks with the sawmill or stonecutter
+### Jess's Shop
+#### Now for sell
+- warp plates
+- compost bags
+#### No longer for sell
+- warp stones
+## Configs
+- Fruits Delight tree fruit will now stay on the tree instead of dropping
+- Fruits Delight foods produces bottles and bowls that are buggy, you can now place those buggy containers into the crafting table turn them back into normal items
+- Region explored logs can now be stripped using farmers delight cutting board and axe
+- Onion ring: Lower the initial mining speed increase
+## Quests
+- Added chorus fruit and blueberry to crop choice quest rewards 
+- Actually remove progressive flight beacon quests
+## Mod Added
+- Too many paintings
 # Farming Crossing 5 v1.1.0
 ## 2 New NPC's are Moving In!
 - Check out the "Inviting More Villagers" quest in the "Farming Crossing!" chapter after you have invited Jess, Pamela, and Sam to find out more!

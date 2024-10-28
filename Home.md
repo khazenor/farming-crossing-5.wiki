@@ -15,7 +15,8 @@
 - Building material duplication with Miles Tickets
 - Flora duplication with bone meal
 - All modpack related texts are located in translation files for easy translation.
-- Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a stonecutter
+- Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a sawmill or a stonecutter
+- Ability to craft many lighting blocks using the torch using a sawmill or a stonecutter
 - Ability to smith non-diamond tools and armors to diamond tier
 ## Visual
 - Minecraft villagers look like animal villagers
@@ -26,6 +27,8 @@
 ## Links
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
+## Datapacks
+- Crafting Tweaks and unlock all recipes from [Vanilla Tweaks](https://vanillatweaks.net/)
 ## Mods
 - [[EMF] Entity Model Features [Fabric & Forge] (by traben_0)](https://www.curseforge.com/minecraft/mc-mods/entity-model-features)
 - [[ETF] Entity Texture Features - [Fabric & Forge] (by traben_0)](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric)
@@ -205,6 +208,7 @@
 - [TerraBlender (NeoForge) (by TheAdubbz)](https://www.curseforge.com/minecraft/mc-mods/terrablender-neoforge)
 - [Tiny Coal (by AzureDoomC)](https://www.curseforge.com/minecraft/mc-mods/tiny-coal)
 - [Tom's Simple Storage Mod (by tom54541)](https://www.curseforge.com/minecraft/mc-mods/toms-storage)
+- [Too Many Paintings! (by axperty)](https://www.curseforge.com/minecraft/mc-mods/too-many-paintings-forge-fabric)
 - [Tool Belt (by gigaherz)](https://www.curseforge.com/minecraft/mc-mods/tool-belt)
 - [Towns and Towers (by Biban_Auriu)](https://www.curseforge.com/minecraft/mc-mods/towns-and-towers)
 - [Trade Cycling (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/trade-cycling)
