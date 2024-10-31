@@ -1,10 +1,10 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.0
+# Farming Crossing 5: Made to Order! v1.1.2
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
 - Complete quests to invite 5 modpack specific npc's to your world
-- Eat food that satisfy for cravings to get random potion buffs
+- [Eat food that satisfy for cravings to get random potion buffs.](https://github.com/khazenor/farming-crossing-5/wiki/Farming-Crossing-Craving-Mechanic)
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 ## Earning Tickets
@@ -26,6 +26,11 @@
 ## Links
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
+## Translation file locations
+### Quest localization files
+- config\ftbquests\quests\lang\en_us.snbt
+### Modpack feature localization files
+- global_packs\fc_packs\modpack_translations\assets\farming_crossing\lang\en_us.json
 ## Datapacks
 - Crafting Tweaks and unlock all recipes from [Vanilla Tweaks](https://vanillatweaks.net/)
 ## Mods
