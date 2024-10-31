@@ -1,3 +1,5 @@
+# Farming Crossing 5 v1.1.2
+- nerf pillager spawns
 # Farming Crossing 5 v1.1.1
 ## FC mechanics
 - torches can now be cut to different lighting blocks with the sawmill or stonecutter
