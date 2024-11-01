@@ -26,6 +26,9 @@
 ## Links
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
+## Known Issues
+- Recipes from MrCrayfish's Stoves from causes the client to crash.  Please avoid using them for now
+- Tom's simple storage controller does not seem to work well with extra storage double chests.  If you want to use them together you would want to stick to single chests
 ## Translation file locations
 ### Quest localization files
 - config\ftbquests\quests\lang\en_us.snbt

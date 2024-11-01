@@ -1,1 +1,0 @@
-- Recipes from MrCrayfish's Stoves from causes the client to crash.  Please avoid using them for now
