@@ -1,6 +1,6 @@
 # Farming Crossing 5 v1.1.3
 ## New Features
-- Brown and red mushrooms can now be used a raw meat replacements for many recipes
+- Brown and red mushrooms can now be used as a raw meat replacements for many recipes
   - Also added Roasted brown and red mushrooms as cooked meat replacements
 ## FC Mechanics
 - gliders are now sold by Jess instead of the market
