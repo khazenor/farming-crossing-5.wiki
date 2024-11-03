@@ -1,3 +1,36 @@
+# Farming Crossing 5 v1.1.3
+## New Features
+- Brown and red mushrooms can now be used a raw meat replacements for many recipes
+  - Also added Roasted brown and red mushrooms as cooked meat replacements
+## FC Mechanics
+- gliders are now sold by Jess instead of the market
+- Prisma glass is now duplicable with tickets
+## Quests
+- Storage expansion quest now gives diamond barrels instead of diamond chests due to the fact the double modded chests does not work well with Tom's simple storage
+## Config
+- Regions Explored flowers and leaves are now compostable
+## Mods Added
+- Glass breaker
+- Glssential
+- Horizontal Glass Panes
+- Item Placer
+  - (you would probably want to reassign the key bind for item placing)
+## Mods Updated
+- Charm of undying
+- entity culling
+- inventory profiles next
+- jei
+- lib ipn
+- lithostitched
+- moonlight
+- relic artifact compact
+- sophisticated backpacks
+- sophisticated core
+- sophisticated storage
+- structory
+- structory towers
+- structurize
+
 # Farming Crossing 5 v1.1.2
 - nerf pillager spawns
 # Farming Crossing 5 v1.1.1

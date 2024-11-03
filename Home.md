@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.2
+# Farming Crossing 5: Made to Order! v1.1.3
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -126,12 +126,15 @@
 - [Fusion (Connected Textures) (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures)
 - [GeckoLib (by Gecko)](https://www.curseforge.com/minecraft/mc-mods/geckolib)
 - [Get It Together, Drops! (by bl4ckscor3)](https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops)
+- [Glass Breaker (by unilock)](https://www.curseforge.com/minecraft/mc-mods/glass-breaker)
+- [Glassential Renewed (Fabric/NeoForge) (by big_energy)](https://www.curseforge.com/minecraft/mc-mods/glassential-renewed)
 - [Global Packs (by JTK222)](https://www.curseforge.com/minecraft/mc-mods/drp-global-datapack)
 - [Golden Hopper (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/golden-hopper)
 - [GraveStone Mod (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod)
 - [Hand Over Your Items (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/hand-over-your-items)
 - [Handcrafted (by terrariumearth)](https://www.curseforge.com/minecraft/mc-mods/handcrafted)
 - [Hang Glider [Forge & Fabric] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/hang-glider)
+- [Horizontal Glass Panes (by witchica)](https://www.curseforge.com/minecraft/mc-mods/horizontal-glass-panes)
 - [Horse Expert (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/horse-expert)
 - [HorseInBoat (by legosteenjaap)](https://www.curseforge.com/minecraft/mc-mods/horseinboat)
 - [Horses can Swim (by gohkenytp)](https://www.curseforge.com/minecraft/mc-mods/horses-can-swim)
@@ -139,6 +142,7 @@
 - [Inventory Profiles Next (by mirinimi)](https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next)
 - [Inventory Totem (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/inventory-totem)
 - [Iris Shaders (by coderbot)](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
+- [Item placer (by Akicater)](https://www.curseforge.com/minecraft/mc-mods/item-placer)
 - [Jade 🔍 (by Snownee)](https://www.curseforge.com/minecraft/mc-mods/jade)
 - [JamLib (by jamalam360)](https://www.curseforge.com/minecraft/mc-mods/jamlib)
 - [Just Another Rotten Flesh to Leather Mod (by alexdaum1)](https://www.curseforge.com/minecraft/mc-mods/just-another-rotten-flesh-to-leather-mod)
