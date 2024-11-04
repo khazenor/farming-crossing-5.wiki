@@ -6,7 +6,7 @@
 - gliders are now sold by Jess instead of the market
 - Prisma glass is now duplicable with tickets
 ## Quests
-- Storage expansion quest now gives diamond barrels instead of diamond chests due to the fact the double modded chests does not work well with Tom's simple storage
+- Storage expansion quest now gives diamond barrels instead of diamond chests due to the fact the modded double chests does not work well with Tom's simple storage
 ## Config
 - Regions Explored flowers and leaves are now compostable
 ## Mods Added
