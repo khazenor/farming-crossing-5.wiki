@@ -1,3 +1,18 @@
+# Farming Crossing 5 v1.1.4
+- This is a client side only update. So [server pack for v1.1.3](https://legacy.curseforge.com/minecraft/modpacks/farming-crossing-5-made-to-order/files/5872693) should still work with this version.
+## Translations
+- Added translation to modpack quests and Farming Crossing mechanics
+- If you want to suggest translation improvements, see the instructions [here](https://github.com/khazenor/farming-crossing-5/wiki/Suggest-Translation-Improvements)
+### Following languages now have support in the modpack using google translate:
+- Traditional Chinese (zh_tw)
+- Simplified Chinese (zh_cn)
+- Korean (ko_kr)
+- Thai (lo_la)
+- Spanish (es_mx)
+- Japanese (ja_jp)
+- Portuguese (pt_br)
+- German (de_de)
+- French (fr_fr)
 # Farming Crossing 5 v1.1.3
 ## New Features
 - Brown and red mushrooms can now be used as a raw meat replacements for many recipes

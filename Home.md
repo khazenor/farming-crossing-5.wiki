@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.3
+# Farming Crossing 5: Made to Order! v1.1.4
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -19,24 +19,32 @@
 - Ability to smith non-diamond tools and armors to diamond tier
 ## Visual
 - Minecraft villagers look like animal villagers
-## Credits
-- Opening panorama and music customization credits to Az
-- Animal Villagers textures adopted from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
-- Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
 ## Links
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
 ## Known Issues
 - Recipes from MrCrayfish's Stoves from causes the client to crash.  Please avoid clicking on the recipes in the recipe book while inside the stove's GUI.
 - Tom's simple storage controller does not seem to work well with extra storage double chests.  If you want to use them together you would want to stick to single chests
-## Translation file locations
-### Quest localization files
-- config\ftbquests\quests\lang\en_us.snbt
-### Modpack feature localization files
-- global_packs\fc_packs\modpack_translations\assets\farming_crossing\lang\en_us.json
-## Datapacks
+## Translations
+- This modpack supports the following language using Google Translate
+  - Traditional Chinese (zh_tw)
+  - Simplified Chinese (zh_cn)
+  - Korean (ko_kr)
+  - Thai (lo_la)
+  - Spanish (es_mx)
+  - Japanese (ja_jp)
+  - Portuguese (pt_br)
+  - German (de_de)
+  - French (fr_fr)
+- If you want to suggest translation improvements, see the instructions [here](https://github.com/khazenor/farming-crossing-5/wiki/Suggest-Translation-Improvements)
+
+## Credits
+- Opening panorama and music customization credits to Az
+- Animal Villagers textures adopted from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
+- Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
+### Datapacks
 - Crafting Tweaks and unlock all recipes from [Vanilla Tweaks](https://vanillatweaks.net/)
-## Mods
+### Mods
 - [[EMF] Entity Model Features [Fabric & Forge] (by traben_0)](https://www.curseforge.com/minecraft/mc-mods/entity-model-features)
 - [[ETF] Entity Texture Features - [Fabric & Forge] (by traben_0)](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric)
 - [AC Digspot Suspicious Sand and Gravel (by LucitheAndroid)](https://www.curseforge.com/minecraft/texture-packs/ac-digspot-suspicious-sand-and-gravel)
