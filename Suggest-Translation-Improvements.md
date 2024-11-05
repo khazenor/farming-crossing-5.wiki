@@ -3,7 +3,7 @@
 2. Update the translation file
 3. Share it with Khazenor on the modpack discord channel
 * d
-* * d
+  * d
 > - Join the modpack discord Server ([Link](https://discord.gg/B34WW6b8X2))
 > - Suggest the translation in the [Modpack Troubleshooting Channel](https://discord.com/channels/815402611800408065/1219798609680400474)
 
