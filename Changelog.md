@@ -13,6 +13,7 @@
 - Portuguese (pt_br)
 - German (de_de)
 - French (fr_fr)
+
 # Farming Crossing 5 v1.1.3
 ## New Features
 - Brown and red mushrooms can now be used as a raw meat replacements for many recipes

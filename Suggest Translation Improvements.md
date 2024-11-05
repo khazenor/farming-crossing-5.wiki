@@ -1,4 +1,4 @@
-# 1. [Download the Farming Crossing 5 Translations] (https://www.dropbox.com/scl/fi/z0vk8hwgdubnbb28yvopq/Farming-Crossing-5-Translations.json?rlkey=zkrw8ad4jjulyo4y59awq3jnh&dl=0)
+# 1. [Download the Farming Crossing 5 Translations](https://www.dropbox.com/scl/fi/z0vk8hwgdubnbb28yvopq/Farming-Crossing-5-Translations.json?rlkey=zkrw8ad4jjulyo4y59awq3jnh&dl=0)
 
 # 2. Update the translation file
 
