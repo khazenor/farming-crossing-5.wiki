@@ -4,10 +4,10 @@
 - Relics: Artifacts Compat
 # Farming Crossing Mechanics
 - Jess now sells packing tapes for cheaper
-# configs
+# Configs
 - disable double doors mod from opening many connected doors/trapdoors/gates
 - disable double doors mod from opening double trapdoors
-# translations
+# Translations
 - updated ko_kr translation thanks to 실명전사강명원
 # Mods Updated
 - entity texture features
