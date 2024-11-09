@@ -1,3 +1,22 @@
+# Farming Crossing 5 v1.1.5
+# Mods Removed (keep in mind before updating)
+- Progressive flight
+- Relics: Artifacts Compat
+# Farming Crossing Mechanics
+- Jess now sells packing tapes for cheaper
+# configs
+- disable double doors mod from opening many connected doors/trapdoors/gates
+- disable double doors mod from opening double trapdoors
+# translations
+- updated ko_kr translation thanks to 실명전사강명원
+# Mods Updated
+- entity texture features
+- inventory profiles next
+- moonlight
+- simple magnets
+- sophisticated backpacks
+- storage drawers
+
 # Farming Crossing 5 v1.1.4
 - This is a client side only update. So [server pack for v1.1.3](https://legacy.curseforge.com/minecraft/modpacks/farming-crossing-5-made-to-order/files/5872693) should still work with this version.
 ## Translations

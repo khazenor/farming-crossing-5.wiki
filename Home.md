@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.4
+# Farming Crossing 5: Made to Order! v1.1.5
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -42,6 +42,8 @@
 - Opening panorama and music customization credits to Az
 - Animal Villagers textures adopted from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
 - Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
+### Translations
+- 실명전사강명원: Korean (ko_kr) contribution
 ### Datapacks
 - Crafting Tweaks and unlock all recipes from [Vanilla Tweaks](https://vanillatweaks.net/)
 ### Mods
@@ -193,14 +195,12 @@
 - [Panda's Falling Tree's (by ThePandaOliver)](https://www.curseforge.com/minecraft/mc-mods/pandas-falling-trees)
 - [PandaLib (by ThePandaOliver)](https://www.curseforge.com/minecraft/mc-mods/pandalib)
 - [Polymorph (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/polymorph)
-- [Progressive Flight (by naszos)](https://www.curseforge.com/minecraft/mc-mods/progressive-flight)
 - [Puzzles Lib [Forge & Fabric] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib)
 - [Rechiseled (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/rechiseled)
 - [Rechiseled: Chipped (by the_iwolfking)](https://www.curseforge.com/minecraft/mc-mods/rechiseled-chipped)
 - [Recipe Essentials[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/recipe-essentials-forge-fabric)
 - [Regions Unexplored (forge/fabric) (by UHQ_GAMES)](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored)
 - [Relics (by SSKirillSS)](https://www.curseforge.com/minecraft/mc-mods/relics-mod)
-- [Relics: Artifacts Compat (by SSKirillSS)](https://www.curseforge.com/minecraft/mc-mods/rar-compat)
 - [Repurposed Structures (Neoforge/Forge) (by telepathicgrunt)](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures)
 - [Resourceful Lib (by ThatGravyBoat)](https://www.curseforge.com/minecraft/mc-mods/resourceful-lib)
 - [Rhino (by LatvianModder)](https://www.curseforge.com/minecraft/mc-mods/rhino)
