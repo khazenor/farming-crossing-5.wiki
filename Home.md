@@ -4,7 +4,7 @@
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
 - Complete quests to invite 5 modpack specific npc's to your world
-- [Eat food that satisfy for cravings to get random potion buffs.](https://github.com/khazenor/farming-crossing-5/wiki/Farming-Crossing-Craving-Mechanic)
+- [Eat food that satisfy your cravings to get random potion buffs.](https://github.com/khazenor/farming-crossing-5/wiki/Farming-Crossing-Craving-Mechanic)
 - Customized Market from FarmingForBlockheads with many things to purchase with Miles Tickets
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 ## Earning Tickets
