@@ -28,15 +28,15 @@
 - Tom's simple storage controller does not seem to work well with extra storage double chests.  If you want to use them together you would want to stick to single chests
 ## Translations
 ### This modpack supports the following language using Google Translate:
-- Traditional Chinese (zh_tw)
-- Simplified Chinese (zh_cn)
-- Korean (ko_kr)
-- Thai (lo_la)
-- Spanish (es_mx)
-- Japanese (ja_jp)
-- Portuguese (pt_br)
-- German (de_de)
 - French (fr_fr)
+- German (de_de)
+- Japanese (ja_jp)
+- Korean (ko_kr)
+- Portuguese (pt_br)
+- Simplified Chinese (zh_cn)
+- Spanish (es_mx)
+- Thai (lo_la)
+- Traditional Chinese (zh_tw)
 ### If you want to suggest translation improvements, see the instructions [here](https://github.com/khazenor/farming-crossing-5/wiki/Suggest-Translation-Improvements)
 
 ## Credits
