@@ -1,3 +1,19 @@
+# Farming Crossing 5 v1.1.6
+## New Mechanic: Construction Materials Trading with Ren!
+- Have too many blocks like cobblestone lying around? Ren is now looking to trade for construction materials!
+- Right click Ren with a stack of duplicable materials and you would be given a construction ticket.
+- Craft a construction ticket with a duplicable material to get a stack of your desired material!
+## Farming Crossing Mechanics
+- Pamela now sells flour, refurbished dough, cheese, milk bottles, bowls and glass bottles
+- Ren now sells nether stars
+## Configs
+- You can now craft cheese with a milk bottle
+## Mods added
+- Diagonal Fences
+- Diagonal Walls
+- Diagonal Windows
+- Cooking for Blockheads
+
 # Farming Crossing 5 v1.1.5
 # Mods Removed (keep in mind before updating)
 - Progressive flight

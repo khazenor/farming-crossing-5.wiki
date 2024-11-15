@@ -8,3 +8,7 @@
 - You can duplicate many flora items from this modpack using bone meal in the crafting table.
 # Building Material Duplication
 - You can duplicate many building materials from this modpack by crafting it with a miles ticket in the crafting table.
+# Building Material Exchange with Ren
+- [After you have moved in Ren](https://github.com/khazenor/farming-crossing-5/wiki/Moving-In-Villagers), he would trade a stack of building materials for a construction ticket.
+- Right click Ren with a stack of duplicable materials and you would be given a construction ticket.
+- Craft a construction ticket with a duplicable material to get a stack of your desired material!

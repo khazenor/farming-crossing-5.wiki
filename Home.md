@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.5
+# Farming Crossing 5: Made to Order! v1.1.6
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -12,6 +12,7 @@
 - [Selling Fishes for Miles Tickets](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#fishing)
 ## Quality of life
 - Building material duplication with Miles Tickets
+- [Convert building materials to other building materials you have already collected.](https://github.com/khazenor/farming-crossing-5/wiki/Modpack-Exclusive-Features#Building-Material-Exchange-with-Ren)
 - Flora duplication with bone meal
 - All modpack related texts are located in translation files for easy translation.
 - Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a sawmill or a stonecutter
@@ -90,6 +91,7 @@
 - [Connectivity[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/connectivity)
 - [Controlling (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/controlling)
 - [Convenient Curios Container (by LeoBeliik)](https://www.curseforge.com/minecraft/mc-mods/convenient-curios-container)
+- [Cooking for Blockheads (by BlayTheNinth)]("https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads")
 - [Corail Woodcutter (by Corail_31)](https://www.curseforge.com/minecraft/mc-mods/corail-woodcutter)
 - [Cosmetic Armor Reworked (by LainMI)](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked)
 - [Crafting on a stick (by OfekN_)](https://www.curseforge.com/minecraft/mc-mods/crafting-on-a-stick)
@@ -100,6 +102,9 @@
 - [Cupboard (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/cupboard)
 - [Curios API Continuation (by SSKirillSS)](https://www.curseforge.com/minecraft/mc-mods/curios-continuation)
 - [Cycle Paintings (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/cycle-paintings)
+- [Diagonal Fences [Forge & Fabric] (by Fuzs)]("https://www.curseforge.com/minecraft/mc-mods/diagonal-fences")
+- [Diagonal Walls (by Fuzs)]("https://www.curseforge.com/minecraft/mc-mods/diagonal-walls")
+- [Diagonal Windows [Forge & Fabric] (by Fuzs)]("https://www.curseforge.com/minecraft/mc-mods/diagonal-windows")
 - [Dis-Enchanting Table (by Lupin)](https://www.curseforge.com/minecraft/mc-mods/dis-enchanting-table)
 - [Dismount Entity (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/dismount-entity)
 - [Domum Ornamentum (by OrionOnline)](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum)
