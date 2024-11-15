@@ -1,4 +1,7 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
+
+[Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
+
 # Farming Crossing 5: Made to Order! v1.1.5
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
