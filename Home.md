@@ -31,20 +31,20 @@
 - French (fr_fr)
 - German (de_de)
 - Japanese (ja_jp)
-- Korean (ko_kr)
+- Korean (ko_kr) (with additional contributions)
 - Portuguese (pt_br)
 - Simplified Chinese (zh_cn)
 - Spanish (es_mx)
 - Thai (lo_la)
 - Traditional Chinese (zh_tw)
+### Translation Contributions:
+- 실명전사강명원: Korean (ko_kr) contribution
 ### If you want to suggest translation improvements, see the instructions [here](https://github.com/khazenor/farming-crossing-5/wiki/Suggest-Translation-Improvements)
 
 ## Credits
 - Opening panorama and music customization credits to Az
 - Animal Villagers textures adopted with permission from [Farming Crossing 4 made by lackygirlmoon](https://www.curseforge.com/minecraft/texture-packs/farming-crossing-4)
 - Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
-### Translations
-- 실명전사강명원: Korean (ko_kr) contribution
 ### Datapacks
 - Crafting Tweaks and unlock all recipes from [Vanilla Tweaks](https://vanillatweaks.net/)
 ### Mods
