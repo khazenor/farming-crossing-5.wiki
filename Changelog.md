@@ -1,3 +1,35 @@
+# Farming Crossing 5 v1.1.7
+## Added Living things mod for more animals in the overwold
+- observation quests added
+- config adapted so they spawn in some region explored biomes too
+- spawn eggs added to collection section of the market
+## Mods Removed (keep in mind before updating)
+- Additional Lights
+## Farming Crossing Mechanic Tweaks
+- Tuff is now duplicable with tickets (and can be traded to Ren)
+## Quests:
+- cranberries are added to the crop supply quest rewards
+## Mods added:
+- living things
+## Mods Updated:
+- Choice theorem's overhauled village
+- camera mod
+- connectivity
+- dumplings delight rewrapped
+- easy npc
+- entity texture features
+- lootr
+- midnight controls
+- moonlight
+- simple magnets
+- storage drawers
+- structurize
+- trashcans
+- Yung's suite of mods
+- sophisticated backpacks
+- sophisticated core
+- sophisticated storage
+
 # Farming Crossing 5 v1.1.6
 ## New Mechanic: Construction Materials Trading with Ren!
 - Have too many blocks like cobblestone lying around? Ren is now looking to trade for construction materials!
