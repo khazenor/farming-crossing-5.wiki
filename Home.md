@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.6
+# Farming Crossing 5: Made to Order! v1.1.7
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -52,7 +52,6 @@
 - [[ETF] Entity Texture Features - [Fabric & Forge] (by traben_0)](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric)
 - [AC Digspot Suspicious Sand and Gravel (by LucitheAndroid)](https://www.curseforge.com/minecraft/texture-packs/ac-digspot-suspicious-sand-and-gravel)
 - [Additional Lanterns (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/additional-lanterns)
-- [Additional Lights (by mgen256)](https://www.curseforge.com/minecraft/mc-mods/additional-lights)
 - [AdoraBuild: Structures (by AdoraBuild)](https://www.curseforge.com/minecraft/mc-mods/adorabuild-structures)
 - [Advanced Netherite (Forge / NeoForge) (by AutovwDev)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
 - [AI Improvements (by QueenOfMissiles)](https://www.curseforge.com/minecraft/mc-mods/ai-improvements)
@@ -171,6 +170,7 @@
 - [libIPN (by mirinimi)](https://www.curseforge.com/minecraft/mc-mods/libipn)
 - [Light Overlay (Rift/Forge/Fabric) (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/light-overlay)
 - [Lithostitched (by Apollo)](https://www.curseforge.com/minecraft/mc-mods/lithostitched)
+- [Living Things (by Buecher_wurm)](https://www.curseforge.com/minecraft/mc-mods/living-things)
 - [Loot Integrations[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/loot-integrations)
 - [Lootr (Forge & NeoForge) (by Noobanidus)](https://www.curseforge.com/minecraft/mc-mods/lootr)
 - [Macaw's Bridges (by sketch_macaw)](https://www.curseforge.com/minecraft/mc-mods/macaws-bridges)

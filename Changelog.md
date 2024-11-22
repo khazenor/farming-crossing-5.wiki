@@ -1,10 +1,10 @@
 # Farming Crossing 5 v1.1.7
+## Mods Removed (keep in mind before updating)
+- Additional Lights
 ## Added Living things mod for more animals in the overwold
 - observation quests added
 - config adapted so they spawn in some region explored biomes too
 - spawn eggs added to collection section of the market
-## Mods Removed (keep in mind before updating)
-- Additional Lights
 ## Farming Crossing Mechanic Tweaks
 - Tuff is now duplicable with tickets (and can be traded to Ren)
 ## Quests:
