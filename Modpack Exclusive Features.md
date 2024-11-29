@@ -1,5 +1,8 @@
 # Receiving and fulfilling villager dining orders
 # Fish Selling
+# Mushroom as meat replacement
+- Mushrooms can be crafted to mushroom patty, which then can be used as meat in some recipes.
+- Mushroom patty can be cooked to be used as cooked meat in some recipes.
 # Furniture Stonecutting
 - You can craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a sawmill or stonecutter
 - Modded logs and planks can be stonecutted to furniture with similar vanilla woods

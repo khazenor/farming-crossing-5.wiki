@@ -1,3 +1,11 @@
+# Farming Crossing 5 v1.1.8
+## Farming Crossing Mechanics
+- Added Mushroom patties and Cooked mushroom patties to use as meat replacement instead of roasted mushrooms to avoid recipe conflicts in the cooking pot.
+- Roasted mushrooms are no longer craftable.
+## Quest
+- Fix one of the reward for final crop supply reward being random reward instead of choice reward
+- Change description of quests to make how to move in Pamela more clear.
+
 # Farming Crossing 5 v1.1.7
 ## Mods Removed (keep in mind before updating)
 - Additional Lights

@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.7
+# Farming Crossing 5: Made to Order! v1.1.8
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -18,6 +18,7 @@
 - Ability to craft all wooden furniture using the log or planks and convert those furniture to other furniture with the same wood type in a sawmill or a stonecutter
 - Ability to craft many lighting blocks using the torch using a sawmill or a stonecutter
 - Ability to smith non-diamond tools and armors to diamond tier
+- [Mushroom can be used a meat replacement](https://github.com/khazenor/farming-crossing-5/wiki/Modpack-Exclusive-Features#Mushroom-as-meat-replacement)
 ## Visual
 - Minecraft villagers look like animal villagers
 ## Links
