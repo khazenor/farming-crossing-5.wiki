@@ -1,3 +1,10 @@
+# Farming Crossing 5 v1.1.9
+## Mods Added
+- Display Case
+## Other Changes
+- Change hunger restored from mushroom patty to be lower than cooked mushroom patty
+- Added some missing translations for furniture log cutting tooltips
+
 # Farming Crossing 5 v1.1.8
 ## Farming Crossing Mechanics
 - Added Mushroom patties and Cooked mushroom patties to use as meat replacement instead of roasted mushrooms to avoid recipe conflicts in the cooking pot.

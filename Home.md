@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.8
+# Farming Crossing 5: Made to Order! v1.1.9
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -107,6 +107,7 @@
 - [Diagonal Windows [Forge & Fabric] (by Fuzs)](https://www.curseforge.com/minecraft/mc-mods/diagonal-windows)
 - [Dis-Enchanting Table (by Lupin)](https://www.curseforge.com/minecraft/mc-mods/dis-enchanting-table)
 - [Dismount Entity (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/dismount-entity)
+- [Display Case (by ChappiePie)](https://www.curseforge.com/minecraft/mc-mods/displaycase)
 - [Domum Ornamentum (by OrionOnline)](https://www.curseforge.com/minecraft/mc-mods/domum-ornamentum)
 - [Double Doors (by Serilum)](https://www.curseforge.com/minecraft/mc-mods/double-doors)
 - [Dumplings Delight Rewrapped (by Joshcraft2002)](https://www.curseforge.com/minecraft/mc-mods/dumplings-delight-rewrapped)
