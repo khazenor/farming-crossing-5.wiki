@@ -28,18 +28,19 @@
 - Recipes from MrCrayfish's Stoves from causes the client to crash.  Please avoid clicking on the recipes in the recipe book while inside the stove's GUI.
 - Tom's simple storage controller does not seem to work well with extra storage double chests.  If you want to use them together you would want to stick to single chests
 ## Translations
-### This modpack supports the following language using Google Translate:
+### This modpack supports the following language using Google Translate (and some languages with addition contributions specified below):
 - French (fr_fr)
 - German (de_de)
 - Japanese (ja_jp)
 - Korean (ko_kr) (with additional contributions)
 - Portuguese (pt_br)
-- Simplified Chinese (zh_cn) (contributions from VM Chinese Translation Group: CoolFairyCirno69, Cat, CarKuno)
+- Simplified Chinese (zh_cn) (with additional contributions)
 - Spanish (es_mx)
 - Thai (lo_la)
 - Traditional Chinese (zh_tw)
 ### Translation Contributions:
 - 실명전사강명원: Korean (ko_kr) contribution
+- VM Chinese Translation Group (CoolFairyCirno69, Cat, CarKuno): Simplified Chinese (zh_cn) contribution
 ### If you want to suggest translation improvements, see the instructions [here](https://github.com/khazenor/farming-crossing-5/wiki/Suggest-Translation-Improvements)
 
 ## Credits
