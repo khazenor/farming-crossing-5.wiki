@@ -1,3 +1,10 @@
+# Farming Crossing 5 v1.1.11
+- Updated zh_cn translation provided by VM Chinese Translation Group (CoolFairyCirno69, Cat, CarKuno)
+
+# Farming Crossing 5 v1.1.10
+## Mods Removed
+- Display Case
+
 # Farming Crossing 5 v1.1.9
 ## Mods Added
 - Display Case

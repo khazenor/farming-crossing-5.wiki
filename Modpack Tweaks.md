@@ -1,7 +1,7 @@
 # Hostile mob spawns
 - Hostile mob spawn is turned off for overworld under normal difficulty.  Spawners should still work.
-  - To spawn hostile mobs, you can change your difficulty to hard, or delete this file: `kubejs\server_scripts\remove_hostile_spawns.js`
-  - Many mob drops from hostile mobs can be purchased in the market
+  - To spawn hostile mobs, you can change your difficulty to hard, or delete this file: `config\incontrol\spawn.json`
+  - Many mob drops from hostile mobs can be obtained in different ways
 
 # Global Game Rules
 - Following gamerules are set for all saves in this modpack:

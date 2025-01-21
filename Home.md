@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.9
+# Farming Crossing 5: Made to Order! v1.1.11
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -34,7 +34,7 @@
 - Japanese (ja_jp)
 - Korean (ko_kr) (with additional contributions)
 - Portuguese (pt_br)
-- Simplified Chinese (zh_cn)
+- Simplified Chinese (zh_cn) (contributions from VM Chinese Translation Group: CoolFairyCirno69, Cat, CarKuno)
 - Spanish (es_mx)
 - Thai (lo_la)
 - Traditional Chinese (zh_tw)
