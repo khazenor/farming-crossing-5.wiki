@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v1.1.11
+# Farming Crossing 5: Made to Order! v1.1.12
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -223,7 +223,7 @@
 - [Sophisticated Core (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core)
 - [Sophisticated Storage (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - [Spyglass Improvements: Zoom, Quick Access... [Fabric/Forge] (by Im_JC52)](https://www.curseforge.com/minecraft/mc-mods/spyglass-improvements)
-- [Stackable127 (by linkachugaming0)](https://www.curseforge.com/minecraft/mc-mods/stackable127)
+- [Stackcraft (by iactu)](https://www.curseforge.com/minecraft/mc-mods/stackcraft)
 - [Storage Delight (Forge & Neoforge) (by axperty)](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge)
 - [Storage Drawers (by Texelsaur)](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)
 - [Structory (by botanydev)](https://www.curseforge.com/minecraft/mc-mods/structory)
