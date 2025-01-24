@@ -1,3 +1,9 @@
+# Farming Crossing 5 v1.1.12
+## Mods Removed
+- stackable
+## Mods Added
+- stackcraft
+
 # Farming Crossing 5 v1.1.11
 - Updated zh_cn translation provided by VM Chinese Translation Group (CoolFairyCirno69, Cat, CarKuno)
 
