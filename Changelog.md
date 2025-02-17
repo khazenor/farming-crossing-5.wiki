@@ -1,3 +1,6 @@
+# Farming Crossing 5 v1.1.13
+- Cranberries now purchaseable from the market
+
 # Farming Crossing 5 v1.1.12
 ## Mods Removed
 - stackable
