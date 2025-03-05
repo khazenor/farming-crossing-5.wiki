@@ -1,7 +1,9 @@
 # Farming Crossing 5 v2.0.0 (in progress)
 ## PLEASE MAKE A BACKUP BEFORE UPDATING! 
+- Windows and horizonal panes of existing builds may disappear after update
 ## Mods removed:
 - horizontal_glass_panes
+- diagonal windows
 - horseinboat
 - itemplacer
 - ForgeConfigAPIPort
@@ -12,14 +14,8 @@
 - flight blocks
 ## Create Support
 - You can craft zinc with copper and andesite
-### material duplication, collection quests and purchaseable in the market
-- crimsite
-- asurine
-- limestone
-- ochrum
-- scoria
-- scorchia
-- veridium
+### Material duplication, collection quests and purchaseable in the market
+- crimsite, asurine, limestone, ochrum, scoria, scorchia, veridium
 ## Other Create support
 - zinc ore added to collection quests
 ## Other mods support
