@@ -1,5 +1,32 @@
-# Farming Crossing 5 v1.1.13
+# Farming Crossing 5 v2.0.0 (in progress)
+## PLEASE MAKE A BACKUP BEFORE UPDATING! 
+## Mods removed:
+- horizontal_glass_panes
+- horseinboat
+- itemplacer
+- ForgeConfigAPIPort
+## Updated to 1.21.1!
+- many existing mods are updated because of this
+## Mods Added:
+- Create
+- flight blocks
+## Create Support
+- You can craft zinc with copper and andesite
+### material duplication, collection quests and purchaseable in the market
+- crimsite
+- asurine
+- limestone
+- ochrum
+- scoria
+- scorchia
+- veridium
+## Other Create support
+- zinc ore added to collection quests
+## Other mods support
+- You can purchase the flight block (allow for a limited creative flight) for 500 tixs in the market
+## Other updates
 - Cranberries now purchaseable from the market
+- Added post boxes and mailboxes to the reward for "exchanging miles tickets" quest
 
 # Farming Crossing 5 v1.1.12
 ## Mods Removed

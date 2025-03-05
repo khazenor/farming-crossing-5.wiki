@@ -34,3 +34,5 @@
 - Chest from logs
 - Sticks from logs
 - Bells are craftable
+## Create
+- Zinc: copper and andesite
