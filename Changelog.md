@@ -12,6 +12,14 @@
 ## Mods Added:
 - Create
 - flight blocks
+- MOAdecor ART
+- MOAdecor BATH
+- MOAdecor COOKERY
+- MOAdecor ELECTRONICS
+- MOAdecor HOLIDAYS
+- MOAdecor TOYS
+- smallhorsestable
+- supplementaries
 ## Create Support
 - You can craft zinc with copper and andesite
 ### Material duplication, collection quests and purchaseable in the market
@@ -23,6 +31,36 @@
 ## Other updates
 - Cranberries now purchaseable from the market
 - Added post boxes and mailboxes to the reward for "exchanging miles tickets" quest
+
+# prototype 4:
+## Mods Added
+- MOAdecor ART
+- MOAdecor BATH
+- MOAdecor COOKERY
+- MOAdecor ELECTRONICS
+- MOAdecor HOLIDAYS
+- MOAdecor TOYS
+- smallhorsestable
+- supplementaries
+## Mods Updated
+- bblcore
+- bridging mod
+- collective
+- cooking for blockheads
+- create
+- curios
+- cycle paintings
+- framed blocks
+- lootr
+- refurbished
+- regions unexplored
+- relics
+- right click harvest
+- sophisticated core
+- waystones
+- yungs better desert temples
+- yungs better nether fortresses
+- yungs better strongholds
 
 # Farming Crossing 5 v1.1.12
 ## Mods Removed
