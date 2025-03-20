@@ -20,6 +20,7 @@
 - MOAdecor TOYS
 - smallhorsestable
 - supplementaries
+- SimpleBackups (config: backup every 30 mins with backups not reaching more than 10 gbs)
 ## Create Support
 - You can craft zinc with copper and andesite
 ### Material duplication, collection quests and purchaseable in the market
@@ -61,6 +62,13 @@
 - yungs better desert temples
 - yungs better nether fortresses
 - yungs better strongholds
+# prototype 5
+## Mods Added:
+- SimpleBackups (config: backup every 30 mins with backups not reaching more than 10 gbs)
+## Mods Updated
+- ExtremeSoundMuffler
+- structureessentials
+- YungsBetterDesertTemples
 
 # Farming Crossing 5 v1.1.12
 ## Mods Removed
