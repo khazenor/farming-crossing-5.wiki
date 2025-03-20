@@ -1,6 +1,5 @@
 # Farming Crossing 5 v2.0.0 (in progress)
 ## PLEASE MAKE A BACKUP BEFORE UPDATING! 
-- Windows and horizonal panes of existing builds may disappear after update
 ## Mods removed:
 - horizontal_glass_panes
 - diagonal windows
