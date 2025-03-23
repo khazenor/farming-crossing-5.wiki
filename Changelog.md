@@ -1,4 +1,52 @@
-# Farming Crossing 5 v2.0.0 (in progress)
+# Farming Crossing 5 v2.0.1
+- Please back up before updating: Additional lanterns is removed
+- Updated Neoforge to v21.1.138
+## Mods Removed
+- Additional Lanterns
+## Mods Downgraded:
+- bblcore (1.21-1.1.77)
+## Mods Updated:
+- amendments
+- artifacts
+- balm
+- block ui
+- create
+- curios api
+- domum ornamentum
+- dumplings delight rewrapped
+- everything copper
+- fast world save
+- framed blocks
+- ftb library
+- fusion
+- gekolib
+- glassential renewed
+- handcrafted
+- inventory profiles next
+- jearchaeology
+- just enough effect descriptions
+- let me despawn
+- lib ipn
+- lootr
+- moonlight lib
+- puzzles lib
+- relics
+- right click harvest
+- smooth chunk
+- simple magnets
+- sophisticated backpacks
+- sophisticated core
+- sophisticated storage
+- storage delight
+- structurize
+- supplementaries
+- travelers titles
+- waystone
+- xaeros minimap
+- xaeros plus
+- yet another config lib
+- yungs better end island
+# Farming Crossing 5 v2.0.0
 ## PLEASE MAKE A BACKUP BEFORE UPDATING! 
 ## Mods removed:
 - horizontal_glass_panes

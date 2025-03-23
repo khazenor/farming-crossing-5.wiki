@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v2.0.0
+# Farming Crossing 5: Made to Order! v2.0.1
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -52,7 +52,6 @@
 ### Mods
 - [[EMF] Entity Model Features [Fabric & Forge] (by Traben)]("https://www.curseforge.com/minecraft/mc-mods/entity-model-features")
 - [[ETF] Entity Texture Features - [Fabric & Forge] (by Traben)]("https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric")
-- [Additional Lanterns (by SuperMartijn642)]("https://www.curseforge.com/minecraft/mc-mods/additional-lanterns")
 - [AdoraBuild: Structures (by AdoraBuild)]("https://www.curseforge.com/minecraft/mc-mods/adorabuild-structures")
 - [Advanced Netherite (Forge / NeoForge) (by AutovwDev)]("https://www.curseforge.com/minecraft/mc-mods/advanced-netherite")
 - [AI Improvements (by QueenOfMissiles)]("https://www.curseforge.com/minecraft/mc-mods/ai-improvements")
