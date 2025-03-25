@@ -1,3 +1,9 @@
+# Farming Crossing 5 v2.0.2
+- zh_cn translation updated
+  - Thank you VM Chinese Translation Group (CoolFairyCirno69, Cat), CarKuno
+## Mods Updated:
+- bblcore
+- balm
 # Farming Crossing 5 v2.0.1
 - Please back up before updating: Additional lanterns is removed
 - Updated Neoforge to v21.1.138
