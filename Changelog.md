@@ -1,9 +1,32 @@
+# Farming Crossing 5 v2.0.3
+- Added a modpack specific fix for MOA DECOR: ELECTRONICS 1.21.1.A
+- Following blocks now duplicable with miles and construction tickets
+  - minecraft:mud
+  - minecraft:mangrove_roots
+  - minecraft:packed_mud
+## Mods Updated
+- Aquaculture
+- Artifacts
+- balm
+- compressed blocks
+- curios
+- entity culling
+- ksyxis
+- loot integrations
+- lootr
+- rechiseled
+- resourcefullib
+- sophisticated core
+- sophisticated storage
+- toms storage
+
 # Farming Crossing 5 v2.0.2
 - zh_cn translation updated
   - Thank you VM Chinese Translation Group (CoolFairyCirno69, Cat), CarKuno
 ## Mods Updated:
 - bblcore
 - balm
+
 # Farming Crossing 5 v2.0.1
 - Please back up before updating: Additional lanterns is removed
 - Updated Neoforge to v21.1.138
