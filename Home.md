@@ -49,7 +49,7 @@
 - Background music are royalty free and composed by [Oneul](https://www.youtube.com/channel/UCM4rFS9nLw2AiBNiDWBNChg)
 ### Datapacks
 - Crafting Tweaks and unlock all recipes from [Vanilla Tweaks](https://vanillatweaks.net/)
-### Mods
+### Mods/Resource Packs
 - [[EMF] Entity Model Features [Fabric & Forge] (by Traben)](https://www.curseforge.com/minecraft/mc-mods/entity-model-features)
 - [[ETF] Entity Texture Features - [Fabric & Forge] (by Traben)](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric)
 - [AC Digspot Suspicious Sand and Gravel (by LucitheAndroid)](https://www.curseforge.com/minecraft/texture-packs/ac-digspot-suspicious-sand-and-gravel)
