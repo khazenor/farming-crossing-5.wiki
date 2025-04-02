@@ -1,3 +1,31 @@
+# Farming Crossing 5 v2.0.4
+## Fixes
+- Some crash issues related to artifacts and relics
+- knives from aquaculture and farmers delight should work on MrCrayfishes cutting board again
+## Mod Interactions
+- remove crafting recipes for copper nugget from everything is copper because create also adds copper nugget (existing everything is copper nuggets can be converted to create nuggets)
+- spyglass can now also be placed in the curios hands slot (to make it easier for you to use using the spyglass hotkey)
+- everything is copper lanterns can now be converted to other lanterns using chipped
+- Bioshrooms from regions explored are added to flora collection
+- Clovers are now compostable
+# FC Features
+- farmersdelight:hot_cocoa is now classified as "hot"
+- Materials dupe-able and tradeable with Ren:
+  - regions_unexplored:silt_coarse_dirt, regions_unexplored:silt_dirt, regions_unexplored:silt_grass_block, regions_unexplored:silt_mud, region_unexplored:silt_podzol
+- Market:
+  - Luck of the sea III book is now available (and other luck of the sea books have their price adjusted)
+  - Some market categories are merged
+## Mods Added
+- Storage Labels
+- Carry on
+- CIT Resewn
+## Resource Packs Added
+- AC Digspot Suspicious Sand and Gravel
+- xali's Enchanted Books
+## Mods Updated
+- Artifacts
+- Relics
+
 # Farming Crossing 5 v2.0.3
 - Added a modpack specific fix for MOA DECOR: ELECTRONICS 1.21.1.A
 - Following blocks now duplicable with miles and construction tickets
