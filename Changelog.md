@@ -1,3 +1,29 @@
+# Farming Crossing 5 v2.0.5
+## Fixes
+- Collection progress counters should now be correct again
+- Quests unstartable should no longer be visible in the quest screen
+## Configs
+- Disable mimics spawning in a campsite
+## Mod Updated
+- FtbQuests
+- Supplementaries
+- Structurize
+- structure essentials
+- Sophisticated storage
+- Sophisticated Core
+- Sophisticated Backpacks
+- Snow Under Trees
+- Polymorph
+- Moonlight
+- mcw fences
+- Forgiving void
+- Disenchanting table
+- Creative Core
+- Controlling
+- Collective
+- Block UI
+- Balm
+
 # Farming Crossing 5 v2.0.4
 ## Fixes
 - Some crash issues related to artifacts and relics
