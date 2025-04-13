@@ -1,3 +1,24 @@
+# Farming Crossing 5 v2.0.6
+## Fixes
+- Fix quest notification not working properly in single player when cheats on not enabled
+- Some zh_cn translation fixes 
+  - Thank you VM Chinese Translation Group (CoolFairyCirno69, Cat), CarKuno
+## Mods Added
+- effortless building
+- building wands
+- create confectionary
+- bells and whistles
+- aquaculture delight
+- every compat
+## FC features
+- minecraft:mossy_cobblestone now dupable
+- Sam now sells: ink sac, glow ink sac, salmon roll, cod roll, kelp roll slice, and rice roll medley
+- Sam no longer sells: fishing link, bobber, and tackle box
+- Storage quest now rewards with diamond chest upgrade instead of diamond chests
+## Mod tweaks
+- Region explored leaf piles are now compostable
+- Flavor profile classified for foods from create confectionary and aquaculture delight
+
 # Farming Crossing 5 v2.0.5
 ## Fixes
 - Collection progress counters should now be correct again
