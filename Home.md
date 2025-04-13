@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v2.0.5
+# Farming Crossing 5: Made to Order! v2.0.6
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -54,13 +54,14 @@
 - [[ETF] Entity Texture Features - [Fabric & Forge] (by Traben)](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric)
 - [AC Digspot Suspicious Sand and Gravel (by LucitheAndroid)](https://www.curseforge.com/minecraft/texture-packs/ac-digspot-suspicious-sand-and-gravel)
 - [AdoraBuild: Structures (by AdoraBuild)](https://www.curseforge.com/minecraft/mc-mods/adorabuild-structures)
-- [Advanced Netherite (Forge / NeoForge) (by AutovwDev)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
+- [Advanced Netherite (Forge / NeoForge) (by Autovw)](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite)
 - [AI Improvements (by QueenOfMissiles)](https://www.curseforge.com/minecraft/mc-mods/ai-improvements)
 - [Almanac Lib (by frikinjay)](https://www.curseforge.com/minecraft/mc-mods/almanac-lib)
 - [Alternate Current (by SpaceWalkerRS)](https://www.curseforge.com/minecraft/mc-mods/alternate-current)
 - [Amendments (by plantspookable)](https://www.curseforge.com/minecraft/mc-mods/amendments)
 - [AppleSkin (by squeek502)](https://www.curseforge.com/minecraft/mc-mods/appleskin)
 - [Aquaculture 2 (by Shadow)](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+- [Aquaculture Delight (A Farmer's Delight Add-on) (by nocubeyt)](https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight)
 - [Architectury API (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 - [Artifacts (by ochotonida)](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 - [Athena (by CodexAdrian)](https://www.curseforge.com/minecraft/mc-mods/athena)
@@ -75,6 +76,7 @@
 - [Biome Music[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/biome-music)
 - [BlockUI (by Raycoms)](https://www.curseforge.com/minecraft/mc-mods/blockui)
 - [Bridging Mod (by CG360)](https://www.curseforge.com/minecraft/mc-mods/bridging-mod)
+- [Building Wands (by nicguzzo)](https://www.curseforge.com/minecraft/mc-mods/building-wands)
 - [Caelus API (Forge/NeoForge) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/caelus)
 - [Camera Mod (by henkelmax)](https://www.curseforge.com/minecraft/mc-mods/camera-mod)
 - [Carry On (by Tschipp)](https://www.curseforge.com/minecraft/mc-mods/carry-on)
@@ -101,6 +103,8 @@
 - [CraftTweaker (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
 - [Crate Delight (Forge & Neoforge) (by axperty)](https://www.curseforge.com/minecraft/mc-mods/crate-delight-forge)
 - [Create (by simibubi)](https://www.curseforge.com/minecraft/mc-mods/create)
+- [Create Confectionery (by Furti_Two)](https://www.curseforge.com/minecraft/mc-mods/create-confectionery)
+- [Create: Bells & Whistles (by syslev)](https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles)
 - [CreativeCore (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/creativecore)
 - [Cristel Lib (by Cristelknight)](https://www.curseforge.com/minecraft/mc-mods/cristel-lib)
 - [Cupboard (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/cupboard)
@@ -117,8 +121,10 @@
 - [Dynamic Lights (by atomicstrykergrumpy)](https://www.curseforge.com/minecraft/mc-mods/dynamic-lights)
 - [Dynamic View[Forge] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/dynamic-view)
 - [Easy NPC (by Kaworru)](https://www.curseforge.com/minecraft/mc-mods/easy-npc)
+- [Effortless Building (by Requioss)](https://www.curseforge.com/minecraft/mc-mods/effortless-building)
 - [Elytra Slot (Fabric/Forge/Quilt) (by TheIllusiveC4)](https://www.curseforge.com/minecraft/mc-mods/elytra-slot)
 - [Entity Culling Fabric/Forge (by tr7zw)](https://www.curseforge.com/minecraft/mc-mods/entityculling)
+- [Every Compat (Wood Good) (by MehVahdJukaar)](https://www.curseforge.com/minecraft/mc-mods/every-compat)
 - [Everything is Copper (by LobsterJonn)](https://www.curseforge.com/minecraft/mc-mods/everythingcopper)
 - [Explorer's Compass (by Chaosyr)](https://www.curseforge.com/minecraft/mc-mods/explorers-compass)
 - [Extreme sound muffler - (Neo)Forge (by LeoBeliik)](https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler)
@@ -273,4 +279,3 @@
 - [YUNG's Better Witch Huts (NeoForge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-better-witch-huts-neoforge)
 - [YUNG's Bridges (NeoForge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-bridges-neoforge)
 - [YUNG's Extras (NeoForge) (by YUNGNICKYOUNG)](https://www.curseforge.com/minecraft/mc-mods/yungs-extras-neoforge)
-
