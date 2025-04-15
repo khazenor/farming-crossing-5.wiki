@@ -1,6 +1,6 @@
 # Farming Crossing 5 v2.0.7
 ## Fixes
-- Catfish fillets should be craftable again (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight)
+- Catfish and tuna fillets should be craftable again (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight)
 ## FC features
 - Sam now sells worms
 - Jess now sells diamond to netherite storage upgrades
