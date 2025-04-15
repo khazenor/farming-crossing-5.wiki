@@ -1,6 +1,13 @@
+# Farming Crossing 5 v2.0.7
+## Fixes
+- Catfish fillets should be craftable again (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight)
+## FC features
+- Sam now sells worms
+- Jess now sells diamond to netherite storage upgrades
+
 # Farming Crossing 5 v2.0.6
 ## Fixes
-- Fix quest notification not working properly in single player when cheats on not enabled
+- Fix quest notification not working properly in single player when cheats are not enabled
 - Some zh_cn translation fixes 
   - Thank you VM Chinese Translation Group (CoolFairyCirno69, Cat), CarKuno
 ## Mods Added
