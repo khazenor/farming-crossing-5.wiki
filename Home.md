@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v2.0.6
+# Farming Crossing 5: Made to Order! v2.1.0
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -64,7 +64,6 @@
 - [Aquaculture Delight (A Farmer's Delight Add-on) (by nocubeyt)](https://www.curseforge.com/minecraft/mc-mods/aquaculture-delight)
 - [Architectury API (by shedaniel)](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 - [Artifacts (by ochotonida)](https://www.curseforge.com/minecraft/mc-mods/artifacts)
-- [Athena (by CodexAdrian)](https://www.curseforge.com/minecraft/mc-mods/athena)
 - [Bad Horse Fix (by HiiJax)](https://www.curseforge.com/minecraft/mc-mods/bad-horse-fix)
 - [Balm (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/balm)
 - [BBL Core (by benbenlaw)](https://www.curseforge.com/minecraft/mc-mods/bbl-core)
@@ -93,6 +92,7 @@
 - [Compost Bag (by Dhyces)](https://www.curseforge.com/minecraft/mc-mods/compost-bag)
 - [Connected Glass (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/connected-glass)
 - [Connectivity (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/connectivity)
+- [Controllable (by MrCrayfish)](https://www.curseforge.com/minecraft/mc-mods/controllable)
 - [Controlling (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/controlling)
 - [Convenient Curios Container (by LeoBeliik)](https://www.curseforge.com/minecraft/mc-mods/convenient-curios-container)
 - [Cooking for Blockheads (by BlayTheNinth)](https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads)
@@ -105,6 +105,7 @@
 - [Create (by simibubi)](https://www.curseforge.com/minecraft/mc-mods/create)
 - [Create Confectionery (by Furti_Two)](https://www.curseforge.com/minecraft/mc-mods/create-confectionery)
 - [Create: Bells & Whistles (by syslev)](https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles)
+- [Create: Vibrant Vaults (by ZLT)](https://www.curseforge.com/minecraft/mc-mods/create-vibrant-vaults)
 - [CreativeCore (by CreativeMD)](https://www.curseforge.com/minecraft/mc-mods/creativecore)
 - [Cristel Lib (by Cristelknight)](https://www.curseforge.com/minecraft/mc-mods/cristel-lib)
 - [Cupboard (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/cupboard)
@@ -191,7 +192,6 @@
 - [Macaw's Trapdoors (by sketch_macaw)](https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors)
 - [Macaw's Windows (by sketch_macaw)](https://www.curseforge.com/minecraft/mc-mods/macaws-windows)
 - [Measurements (by Mrbysco)](https://www.curseforge.com/minecraft/mc-mods/measurements)
-- [MidnightControls (by Motschen)](https://www.curseforge.com/minecraft/mc-mods/midnightcontrols)
 - [MOA DECOR: ART (by moa666creator)](https://www.curseforge.com/minecraft/mc-mods/moa-decor-art)
 - [MOA DECOR: BATH (by moa666creator)](https://www.curseforge.com/minecraft/mc-mods/moa-decor-bath)
 - [MOA DECOR: COOKERY (by moa666creator)](https://www.curseforge.com/minecraft/mc-mods/moa-decor-cookery)
@@ -218,6 +218,8 @@
 - [Rechiseled (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/rechiseled)
 - [Rechiseled: Chipped (by the_iwolfking)](https://www.curseforge.com/minecraft/mc-mods/rechiseled-chipped)
 - [Recipe Essentials[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/recipe-essentials-forge-fabric)
+- [Refined Storage - Quartz Arsenal (by raoulvdberge)](https://www.curseforge.com/minecraft/mc-mods/refined-storage-quartz-arsenal)
+- [Refined Storage (by raoulvdberge)](https://www.curseforge.com/minecraft/mc-mods/refined-storage)
 - [Regions Unexplored (forge/fabric) (by UHQ_GAMES)](https://www.curseforge.com/minecraft/mc-mods/regions-unexplored)
 - [Relics (by SSKirillSS)](https://www.curseforge.com/minecraft/mc-mods/relics-mod)
 - [Repurposed Structures (Neoforge/Forge) (by telepathicgrunt)](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures)
@@ -226,7 +228,6 @@
 - [RightClickHarvest (by jamalam360)](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest)
 - [Searchables (by Jaredlll08)](https://www.curseforge.com/minecraft/mc-mods/searchables)
 - [Server Performance - Smooth Chunk Save[Forge/Fabric] (by someaddon)](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save)
-- [Simple Backups (by MelanX)](https://www.curseforge.com/minecraft/mc-mods/simple-backups)
 - [Simple Magnets (by SuperMartijn642)](https://www.curseforge.com/minecraft/mc-mods/simple-magnets)
 - [Skinned Carts (by Mrbysco)](https://www.curseforge.com/minecraft/mc-mods/skinned-carts)
 - [Small horse stable (by SuperWarioModTeam)](https://www.curseforge.com/minecraft/mc-mods/small-horse-stable)
@@ -237,6 +238,7 @@
 - [Sophisticated Storage (by P3pp3rF1y)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage)
 - [Spyglass Improvements: Zoom, Quick Access... [Fabric/NeoForge] (by Im_JC52)](https://www.curseforge.com/minecraft/mc-mods/spyglass-improvements)
 - [Stackcraft (by iactu)](https://www.curseforge.com/minecraft/mc-mods/stackcraft)
+- [Stitch (formerly Athena) (by CodexAdrian)](https://www.curseforge.com/minecraft/mc-mods/stitch)
 - [Storage Delight (Forge & Neoforge) (by axperty)](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge)
 - [Storage Drawers (by Texelsaur)](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)
 - [Storage Labels (by MehVahdJukaar)](https://www.curseforge.com/minecraft/mc-mods/labels)

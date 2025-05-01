@@ -1,3 +1,23 @@
+# Farming Crossing 5 v2.1.0 (upcoming)
+## Fixes
+- Catfish and tuna fillets should be craftable again (again) (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight) (last update didn't fix this bug properly)
+## mod removed:
+- midnight controls
+- simple backups
+## mod added:
+- controllable
+- refined storage
+- refined storage quartz arsenal
+- create: vibrant vaults
+## Mod Customization
+- refined storage disks are not craftable, they will be obtainable in quests
+## Quality of Life
+- regions explored shrubs are now compostable
+- cow in a jar can now be crafted with milk buckets and a seed
+- dirt like blocks can be converted to normal dirt blocks in a crafting table
+  - (coarse_dirt, ashen_dirt, peat_coarse_dirt, peat_dirt, silt_coarse_dirt, silt_dirt)
+- bones can now be crafted from bone meals and a stick
+
 # Farming Crossing 5 v2.0.7
 ## Fixes
 - Catfish and tuna fillets should be craftable again (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight)
