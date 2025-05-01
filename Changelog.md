@@ -1,4 +1,4 @@
-# Farming Crossing 5 v2.1.0 (upcoming)
+# Farming Crossing 5 v2.1.0
 ## Fixes
 - Catfish and tuna fillets should be craftable again (again) (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight) (last update didn't fix this bug properly)
 ## mod removed:
