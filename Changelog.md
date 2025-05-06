@@ -1,3 +1,7 @@
+# Farming Crossing 5 v2.1.1
+## Fixes
+- fix initial refined storage 1k disk reward not working
+- update scripts to hopefully improve performance for first time generating a single player world
 # Farming Crossing 5 v2.1.0
 ## Fixes
 - Catfish and tuna fillets should be craftable again (again) (Remove farmer's delight cutting recipes for most aquaculture fishes introduced by aquaculture delight) (last update didn't fix this bug properly)
