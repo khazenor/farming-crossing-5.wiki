@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v2.1.0
+# Farming Crossing 5: Made to Order! v2.1.2
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -9,7 +9,8 @@
 - Hostile mobs do not spawn outside of spawners in overworld under normal difficulty
 ## Earning Tickets
 - [Selling meals directly to villagers](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#cooking)
-- [Selling Fishes for Miles Tickets](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#fishing)
+- [Selling seafood dishes for Miles Tickets](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#fishing)
+- [Quest rewards for collection progress](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#collection-quests)
 ## Quality of life
 - Building material duplication with Miles Tickets
 - [Convert building materials to other building materials you have already collected.](https://github.com/khazenor/farming-crossing-5/wiki/Modpack-Exclusive-Features#Building-Material-Exchange-with-Ren)

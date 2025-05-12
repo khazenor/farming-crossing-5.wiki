@@ -1,3 +1,10 @@
+# Farming Crossing 5 v2.1.2
+## Fixes
+- Storage casing and storage parts can now be recombine together in the crafting bench after being separated via shift clicking
+## Farming Crossing Core Mechanics
+- You can now purchase refined storage storage disks in the market (the best way to get them is still from the quests)
+- Fishes are now only sold though cooking seafood dishes for villagers ([Updated wiki article](https://github.com/khazenor/farming-crossing-5/wiki/Miles-Tickets#fishing))
+- Added JEI tip for Miles Ticket to help people know how to get miles tickets
 # Farming Crossing 5 v2.1.1
 ## Fixes
 - fix initial refined storage 1k disk reward not working

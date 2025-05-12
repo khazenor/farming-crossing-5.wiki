@@ -6,9 +6,23 @@
 
 # Earning Miles Tickets
 ## Fishing
-- You can put two of most fishes in a crafting table and get tickets! The amount of tickets they go for depends on how rare the fishes is to catch!
-- If you catch a tuna, you can craft a nigiri plate with it and sell it directly to customers (villager, fc5 npc, or market merchant) by right clicking them with the nigiri plate in your hand
-- Similarly, if you catch a catfish, you can cook it to a fried catfish and cheesy grits and sell it directly to customers
+- Many fishes from Aquaculture can be cooked into meals that can be sold to the villagers directly
+- To sell the seafood dishes, approach a customer (villager, fc5 npc, or market merchant) and right clicking them with the dish in your hand
+
+List of sale-able seafood dishes and their prices:
+  - 'kubejs:nigiri_plate': 16,
+  - 'kubejs:fried_catfish_with_cheesy_grits': 16,
+  - 'aquaculturedelight:jellyfish_jelly': 4,
+  - 'aquaculturedelight:bass_stew': 3,
+  - 'aquaculturedelight:fish_chorba': 5,
+  - 'aquaculturedelight:halaszle': 5,
+  - 'aquaculturedelight:fish_and_chips': 4,
+  - 'aquaculturedelight:buckling': 2,
+  - 'aquaculturedelight:baked_pollock_with_carrots': 4,
+  - 'aquaculturedelight:halibut_with_tartar_sauce': 5,
+  - 'aquaculturedelight:turtle_meat_dish': 5,
+  - 'aquaculturedelight:rollmops': 2,
+  - 'aquaculturedelight:fried_perch_roll': 2
 
 ## Cooking
 - You can earn tickets by cooking dishes for the villagers!
