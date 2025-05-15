@@ -29,14 +29,14 @@
 - Recipes from MrCrayfish's Stoves from causes the client to crash.  Please avoid clicking on the recipes in the recipe book while inside the stove's GUI.
 - Tom's simple storage controller does not seem to work well with extra storage double chests.  If you want to use them together you would want to stick to single chests
 ## Common Questions:
-### I can't turn off any resource pack in the resource pack folder!
+### ❓ I can't turn off any resource pack in the resource pack folder!
 - resources are globally loaded in this pack since curseforge will not approve modpacks unless resources and data backs are included in the modpack meta data.  The only way I know how to get around this is by making the reoucepack folder (default download folder for curseforge) be globally loaded.
 - Here are the steps to remove this global resource pack load:
   1. Install new instance of modpack
   2. Remove the line `"resourcepacks/",` under `[resourcepacks]` in file `config\global_data_and_resourcepacks.toml` (line 17)
   3. Run modpack
   4. Go to resource packs in settings and attempt to remove undesirable resource packs
-### My hotbar is raised up!
+### ❓ My hotbar is raised up!
 - This is a case of "working as intended" - it's a setting within Controllable to make room on the screen for the button prompts that appear across the bottom below the hotbar, and to render the UI more like on console.
 - To disable the feature and move the hotbar back down to where it usually is, open "Options..." in the menu, click on the controller icon to the right of "Controls...", then open the Settings tab. Scroll down about halfway to the "Display" section and disable the "Console Hotbar" feature.
 ## Translations
