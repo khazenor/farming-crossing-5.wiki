@@ -1,3 +1,9 @@
+# Farming Crossing 5 v2.1.3
+## Fixes
+- JEI crafting button should now work with Refined Storage
+## Mod Added
+- refined storage jei integration
+
 # Farming Crossing 5 v2.1.2
 ## Fixes
 - Storage casing and storage parts can now be recombine together in the crafting bench after being separated via shift clicking
