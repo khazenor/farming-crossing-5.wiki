@@ -25,6 +25,9 @@
 ## Links
 - If you enjoy my modpacks and want to support me.  I accept donations here: https://ko-fi.com/khazenorsmodpacks
 - You can join my modpack discord ([Link](https://discord.gg/B34WW6b8X2)) if you are interested
+## Playthroughs
+- This video by emmalution is a very good overview of features in this pack
+  - [![I Spent 100 Days in Animal Crossing in Minecraft - Farming Crossing 5 Modpack](https://img.youtube.com/vi/1-VT5D_v3F8/0.jpg)](https://youtu.be/1-VT5D_v3F8?si=-WqersGEW7O_U_-t)
 ## Known Issues
 - Recipes from MrCrayfish's Stoves from causes the client to crash.  Please avoid clicking on the recipes in the recipe book while inside the stove's GUI.
 - Tom's simple storage controller does not seem to work well with extra storage double chests.  If you want to use them together you would want to stick to single chests
