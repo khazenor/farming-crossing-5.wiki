@@ -6,8 +6,8 @@
 ## Mods Updated
 - create confectionery
 - create
-## configs
-- disable xaeros update check
+## Configs
+- Disable xaeros update check
 
 # Farming Crossing 5 v2.1.4
 - Added support for translations for Miles Ticket translations
