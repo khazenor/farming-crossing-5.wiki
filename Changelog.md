@@ -1,3 +1,14 @@
+# Farming Crossing 5 v2.1.5
+## Update neoforge to v21.1.201
+## Mods Added
+- create addition
+- copycats
+## Mods Updated
+- create confectionery
+- create
+## configs
+- disable xaeros update check
+
 # Farming Crossing 5 v2.1.4
 - Added support for translations for Miles Ticket translations
 - Update quests to reflect seafood selling mechanics

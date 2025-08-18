@@ -1,5 +1,5 @@
 ![Farming Crossing 5 Icon](https://media.forgecdn.net/attachments/994/209/icon_hires.jpg)
-# Farming Crossing 5: Made to Order! v2.1.4
+# Farming Crossing 5: Made to Order! v2.1.5
 ## Core mechanics
 - Collection quests for flora, animals, minerals, cooking, and fishing
 - Building prompts with given block palettes
@@ -42,6 +42,8 @@
 ### ❓ My hotbar is raised up!
 - This is a case of "working as intended" - it's a setting within Controllable to make room on the screen for the button prompts that appear across the bottom below the hotbar, and to render the UI more like on console.
 - To disable the feature and move the hotbar back down to where it usually is, open "Options..." in the menu, click on the controller icon to the right of "Controls...", then open the Settings tab. Scroll down about halfway to the "Display" section and disable the "Console Hotbar" feature.
+### ❓ When I start up the server for the first time, it keeps lagging every few seconds.
+- Try restarting your client and the server.  When this happens to me this usually fixes the issue
 ## Translations
 ### This modpack supports the following language using Google Translate (and some languages with addition contributions specified below):
 - French (fr_fr)
