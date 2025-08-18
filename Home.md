@@ -44,6 +44,8 @@
 - To disable the feature and move the hotbar back down to where it usually is, open "Options..." in the menu, click on the controller icon to the right of "Controls...", then open the Settings tab. Scroll down about halfway to the "Display" section and disable the "Console Hotbar" feature.
 ### ❓ When I start up the server for the first time, it keeps lagging every few seconds.
 - Try restarting your client and the server.  When this happens to me this usually fixes the issue
+### 🔎 Server troubleshooting tips
+- Make sure you download the server packs from the curseforge website, not using the curseforge app
 ## Translations
 ### This modpack supports the following language using Google Translate (and some languages with addition contributions specified below):
 - French (fr_fr)
