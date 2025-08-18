@@ -46,6 +46,7 @@
 - Try restarting your client and the server.  When this happens to me this usually fixes the issue
 ### 🔎 Server troubleshooting tips
 - Make sure you download the server packs from the curseforge website, not using the curseforge app
+- Make sure Java SE 21 is installed (minimum java requirment for mincraft 1.21.1).  You can check your current minecraft version in windows by opening command prompt and type `java -version`
 ## Translations
 ### This modpack supports the following language using Google Translate (and some languages with addition contributions specified below):
 - French (fr_fr)
