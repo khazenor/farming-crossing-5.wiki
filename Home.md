@@ -44,6 +44,9 @@
 - To disable the feature and move the hotbar back down to where it usually is, open "Options..." in the menu, click on the controller icon to the right of "Controls...", then open the Settings tab. Scroll down about halfway to the "Display" section and disable the "Console Hotbar" feature.
 ### ❓ When I start up the server for the first time, it keeps lagging every few seconds.
 - Try restarting your client and the server.  When this happens to me this usually fixes the issue
+### ❓ Why do I have a permanent blindness effect when I start the modpack?  Why can't I run?
+-  Every now and then, someone has reported that and/or losing the ability to sprint/run, but there just has never been enough evidence or information to pinpoint the cause. The TL;DR is that if closing the game and reloading it doesn't work, others have resolved the problem by either dying and respawning or using console commands if cheats are enabled to clear all effects. Something like this in the console: (switch to @a for all players, for example) `/effect @s clear`.
+- If you are reliably able to trigger this issue from a new install of the modpack. Please join the discord and let us know.
 ### 🔎 Server troubleshooting tips
 - Download the server packs from the curseforge website, not using the curseforge app
 - Java SE 21 needs to be installed (minimum java requirment for mincraft 1.21.1).  You can check your current minecraft version in windows by opening command prompt and type `java -version`

@@ -1,3 +1,5 @@
+# Server Pack v2
+- remove some client side only mods from server pack
 # Farming Crossing 5 v2.1.5
 ## Update neoforge to v21.1.201
 ## Mods Added
